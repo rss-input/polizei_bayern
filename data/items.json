@@ -1,6 +1,334 @@
 [
   {
     "body": [
+      "--- In Absprache mit der Staatsanwaltschaft Augsburg ---",
+      "Göggingen - Am Dienstag (24.11.2026), gegen 18.30 Uhr, attackierte ein 18-Jähriger im psychischen Ausnahmezustand seine Mutter in der Radaustraße und verletzte diese.",
+      "Die 60-Jährige erlitte dabei schwere Verletzungen und kam zur medizinischen Behandlung in ein Krankenhaus.",
+      "Der 18-jährige Tatverdächtige konnte vor Ort festgenommen werden. Auf Antrag der Staatsanwaltschaft wurde der 18-Jährige im weiteren Verlauf einem Haftrichter vorgeführt, welcher einen Unterbringungsbefehl gegen diesen erließ.",
+      "Die Polizei ermittelt nun wegen Gefährlicher Körperverletzung.",
+      "Der 18-Jährige besitzt die deutsche Staatsangehörigkeit."
+    ],
+    "case_key": "f1e91a2d0b45e063",
+    "case_ordinal": 5,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "c84a7d04d404d85457c5b94573321f10b308377c016d1044ed2b83d4324eaf5f",
+    "guid": "urn:polizei-bayern:112297:f1e91a2d0b45e063",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "--- In Absprache mit der Staatsanwaltschaft Augsburg ---"
+  },
+  {
+    "body": [
+      "Innenstadt - Am Freitag (27.11.2026), gegen 18.55 Uhr, blendete ein 16-jähriger Jugendlicher Polizeibeamte in einem Streifenwagen in der Straße „Alte Gasse“ mit einem Laserpointer.",
+      "Die Beamten hielten an und kontrollierten ihn sowie seinen 16-jährigen Begleiter. Die beiden Polizisten erlitten leichte Verletzungen.",
+      "Die Polizei stellte den Laserpointer und einen E-Scooter sicher. Der Roller hatte kein aktuelles Versicherungskennzeichen und wies weitere Mängel auf.",
+      "Die Polizei ermittelt wegen gefährlichen Eingriffs in den Straßenverkehr, gefährlicher Körperverletzung und tätlichen Angriffs auf Vollstreckungsbeamte gegen die beiden Jugendlichen.",
+      "Der 16-Jährige hat die deutsche und irakische Staatsangehörigkeit. Sein 16-jähriger Begleiter hat die rumänische Staatsangehörigkeit."
+    ],
+    "case_key": "ab906ce5800106c9",
+    "case_ordinal": 6,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "eda18c82391f2984cf325e5cf3875c22abbf4d82a3eda673842d2093e561c7e4",
+    "guid": "urn:polizei-bayern:112297:ab906ce5800106c9",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "Innenstadt - Am Freitag (27.11.2026), gegen 18.55 Uhr, blendete ein 16-jähriger Jugendlicher Polizeibeamte in einem Streifenwagen in der Straße „Alte Gasse“ mit einem Laserpointer."
+  },
+  {
+    "body": [
+      "Universitätsviertel - Am Sonntag (29.11.2026), gegen 15.15 Uhr, war ein 46-Jähriger alkoholisiert mit seinem Auto unterwegs und verursachte hierbei einen Verkehrsunfall in der Dornierstraße. Anschließend flüchtete er.",
+      "Der 78-jährige Geschädigte des Verkehrsunfalls verfolgte den 46-Jährigen und hielt ihn bis zum Eintreffen der Polizei fest. Die Polizei kontrollierte anschließend den Mann und stellte dabei deutlichen Alkoholgeruch fest.",
+      "Während der Kontrolle griff der 46-Jährige die beiden Polizeibeamte an. Der 46-Jährige schlug in Richtung der Beamten und traf einen von ihnen am Kopf. Eine zweite Beamtin wurde ebenfalls leicht verletzt.",
+      "Die Polizei fesselte den Mann und brachte ihn zur Blutentnahme auf die Dienststelle.",
+      "Die Polizei ermittelt wegen Beleidigung, Körperverletzung, tätlichen Angriffs und Widerstands gegen Vollstreckungsbeamte gegen den 46-jährigen Mann.",
+      "Der 46-Jährige besitzt die deutsche Staatsangehörigkeit."
+    ],
+    "case_key": "c28240e19a0d2800",
+    "case_ordinal": 9,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "5a2d534f77f7341025fe8d8282f2f554429f9ad9658979b788b63ded82432731",
+    "guid": "urn:polizei-bayern:112297:c28240e19a0d2800",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "Universitätsviertel - Am Sonntag (29.11.2026), gegen 15.15 Uhr, war ein 46-Jähriger alkoholisiert mit seinem Auto unterwegs und verursachte hierbei einen Verkehrsunfall in der Dornierstraße."
+  },
+  {
+    "body": [
+      "Kriegshaber - Am Freitag (27.11.2026), gegen 13.35 Uhr, schlug ein bislang unbekannter Täter einem 16-Jährigen im Bereich der Tunnelstraße ins Gesicht. Anschließend flüchtete der Täter",
+      "Dabei fielen das Mobiltelefon und die Kopfhörer des Jugendlichen zu Boden. Ob der Täter die Gegenstände mitnahm, ist Bestandteil der Ermittlungen.",
+      "Die Polizei ermittelt wegen gefährlicher Körperverletzung und des Verdachts des Diebstahls gegen einen bislang unbekannten Täter.",
+      "Hinweise nimmt die Polizeiinspektion Augsburg West, unter der Telefonnummer 0821/323-2510, entgegen."
+    ],
+    "case_key": "b1bff18a3b4c0f46",
+    "case_ordinal": 11,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "d13b8a1299c2dd9cbdaa6de487e5f43feefcb745708736e7f1c8b1e34fb15bae",
+    "guid": "urn:polizei-bayern:112297:b1bff18a3b4c0f46",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "Kriegshaber - Am Freitag (27.11.2026), gegen 13.35 Uhr, schlug ein bislang unbekannter Täter einem 16-Jährigen im Bereich der Tunnelstraße ins Gesicht."
+  },
+  {
+    "body": [
+      "--- In Absprache mit der Staatsanwaltschaft Augsburg ---",
+      "Landkreis Aichach-Friedberg - Am Freitag (27.11.2026), gegen 09.30 Uhr, täuschte ein Anrufer einer Frau einen Notfall in ihrer Familie vor und forderte Geld und Wertgegenstände.",
+      "Die Frau übergab diese später einem Abholer. Angehörige bemerkten den Betrug, hielten den 30-jährigen Abholer fest und verständigten die Polizei.",
+      "Die Beamten nahmen den Mann fest und stellten die übergebenen Gegenstände sicher. Der 30-Jährige wurde am Folgetag einem Haftrichter vorgeführt, welcher Haftbefehl gegen diesen erließ. Der Tatverdächtige wurde daraufhin in eine Justizvollzugsastalt verbracht.",
+      "Angaben zur Höhe des erlangten Vermögenswerts werden nicht gemacht.",
+      "Die Kriminalpolizei ermittelt wegen bandenmäßigen Betrugs gegen den 30-jährigen Mann.",
+      "Er besitzt die polnische Staatsangehörigkeit.",
+      "Hinweis: Der oder die Täter verwendeten im vorliegenden Fall offensichtlich KI, um die Stimmen von Personen täuschend echt zu imitieren.",
+      "Bei den sogenannten Schockanrufen bringen Täter Bürgerinnen und Bürger durch verschiedenste Maschen und das Schüren von Ängsten dazu, Bargeld oder andere Vermögenswerte zu übergeben.",
+      "Die Polizei gibt deshalb unter anderem folgende Tipps:",
+      "- Die Polizei wird Sie niemals um Geldbeträge bitten.",
+      "- Übergeben Sie nie Geld an unbekannte Personen.",
+      "- Überprüfen Sie Angaben persönlich durch telefonische Nachfrage bei der Behörde oder den jeweiligen Angehörigen unter der Ihnen bekannten Telefonnummer.",
+      "- Suchen Sie die Telefonnummer der jeweiligen Behörde selbst heraus.",
+      "- Lassen Sie niemals unbekannte Personen in Ihre Wohnung.",
+      "- Verständigen Sie bei verdächtigen Feststellungen umgehend den Polizeinotruf 110.",
+      "Weitere Informationen hierzu finden Sie unter folgenden Links:",
+      "https://www.polizei.bayern.de/nmmo",
+      "https://www.polizei-beratung.de/themen-und-tipps/betrug/enkeltrick"
+    ],
+    "case_key": "c6e6cbd572b31ac1",
+    "case_ordinal": 19,
+    "categories": [
+      "Organisierte Kriminalität"
+    ],
+    "content_hash": "dbe3c0e93cfab20bc56324be7e3ee2eb6db4d2697eb3ccda0387b50cb971127d",
+    "guid": "urn:polizei-bayern:112297:c6e6cbd572b31ac1",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "--- In Absprache mit der Staatsanwaltschaft Augsburg ---"
+  },
+  {
+    "body": [
+      "Höchstädt a.d. Donau - Am Freitag (27.11.2026), gegen 22.30 Uhr geriet ein Nebengebäude im Bruckwörthweg in Brand.",
+      "Die eintreffenden Einsatzkräfte der Feuerwehr konnten das Feuer löschen. Durch den Brand wurden keine Personen verletzt.",
+      "Der entstandene Sachschaden ist Gegenstand der Ermittlungen.",
+      "Die Kriminalpolizei Dillingen ermittelt nun wegen fahrlässiger Brandstiftung."
+    ],
+    "case_key": "02d3293ac376df11",
+    "case_ordinal": 20,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "f703e0e8b0a7c8e841d593d649bdc27ffe759a0ec32669569e38b5a6257a9383",
+    "guid": "urn:polizei-bayern:112297:02d3293ac376df11",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112297/index.html",
+    "organization": "Polizeipräsidium Schwaben Nord",
+    "published_ts": 1796050860,
+    "source_id": "112297",
+    "source_title": "Medieninfo Nordschwaben - 30.11.2026",
+    "title": "Höchstädt a.d."
+  },
+  {
+    "body": [
+      "Drogen am Steuer",
+      "KEMPTEN. Am Sonntagnachmittag gegen 15:15 Uhr kontrollierten Beamte in der Immenstädter Straße einen 35-jährigen polnischen Pkw-Fahrer. Der Mann wirkte sehr nervös und gab an, vor einigen Tagen Amphetamine konsumiert zu haben. Ein Drogentest war positiv auf Kokain und Amphetamin. Gegen 20:45 Uhr kontrollierten Beamte am Adenauerring einen 39-jährigen deutschen E-Scooter-Fahrer. Dieser gab an, Stunden zuvor Cannabis konsumiert zu haben. Bei beiden Männern wurde eine Blutentnahme durchgeführt und die Weiterfahrt unterbunden. Sollte das Blutergebnis über dem Grenzwert liegen, müssen beide Männer mit einer mittleren dreistelligen Geldbuße, Punkten im Verkehrszentralregister und einem einmonatigen Fahrverbot rechnen. (PI Kempten)"
+    ],
+    "case_key": "d355835881648882",
+    "case_ordinal": 1,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "d355835881648882225a4eb83dbf0123e18afb6094456da2c4cb24c43efa4fbd",
+    "guid": "urn:polizei-bayern:112267:d355835881648882",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "Drogen am Steuer"
+  },
+  {
+    "body": [
+      "Angriff auf Sicherheitsdienst und Polizisten",
+      "SONTHOFEN. Am Sonntagmorgen kam es in einer Unterkunft zu einer körperlichen Auseinandersetzung. Eine 26-jährige Ukrainerin griff einen 33-jährigen somalischen Sicherheitsmitarbeiter an und verletzte diesen leicht. Die Frau zeigte sich gegenüber den Beamten äußerst aggressiv. Im Zuge der polizeilichen Maßnahmen griff sie mehrfach nach den Polizisten, wobei ein Beamter leichte Verletzungen erlitt. Die Polizei ermittelt nun wegen Körperverletzung gegen die 26-Jährige. (PI Sonthofen)"
+    ],
+    "case_key": "89ca2d8e09448b13",
+    "case_ordinal": 3,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "89ca2d8e09448b131c8a3ce97977c723005ab2c6ed21f9e7e0800d4e77be4d3d",
+    "guid": "urn:polizei-bayern:112267:89ca2d8e09448b13",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "Angriff auf Sicherheitsdienst und Polizisten"
+  },
+  {
+    "body": [
+      "Alkohol und Cannabis auf dem E-Scooter",
+      "KAUFBEUREN. Am Sonntagmorgen kontrollierten Beamte der Polizeiinspektion Kaufbeuren einen 54-jährigen deutschen E-Scooter-Fahrer. Dabei nahmen die Beamten Alkoholgeruch sowie Anzeichen für den Konsum von Cannabis wahr. Die Polizeibeamten ordneten eine Blutentnahme an und untersagten die Weiterfahrt. Der Mann muss mit einem mittleren dreistelligen Bußgeld, Punkten im Verkehrszentralregister und einem Fahrverbot rechnen. (PI Kaufbeuren)"
+    ],
+    "case_key": "16cbe6a7e89be311",
+    "case_ordinal": 10,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "16cbe6a7e89be31160a2690164e7f18e0068f5ab6e64cc0487e14bf43a9f36dd",
+    "guid": "urn:polizei-bayern:112267:16cbe6a7e89be311",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "Alkohol und Cannabis auf dem E-Scooter"
+  },
+  {
+    "body": [
+      "E-Scooter-Fahrer unter Cannabiseinfluss",
+      "KAUFBEUREN. Am Sonntagabend war ein 44-jähriger italienischer E-Scooter-Fahrer unter dem Einfluss von Cannabis im Stadtgebiet unterwegs. Die Beamten ordneten eine Blutentnahme an. Der Mann musste seinen Weg zu Fuß fortsetzen. Der Fahrer wurde angezeigt und muss mit einem Fahrverbot, Punkten im Fahreignungsregister sowie einem mittleren dreistelligen Bußgeld rechnen. (PI Kaufbeuren)"
+    ],
+    "case_key": "2b2f5fdb3caa17ae",
+    "case_ordinal": 12,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "2b2f5fdb3caa17ae6c5812ab93a4e39be21759e498f259355666ac2485c8c1da",
+    "guid": "urn:polizei-bayern:112267:2b2f5fdb3caa17ae",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "E-Scooter-Fahrer unter Cannabiseinfluss"
+  },
+  {
+    "body": [
+      "Fahrt unter Drogeneinfluss",
+      "THANNHAUSEN. Am Sonntag gegen 17:00 Uhr kontrollierten Beamte einen 16-jährigen Fahrer eines Kleinkraftrades in der Fritz-Kieninger-Straße. Der Jugendliche zeigte drogentypische Auffälligkeiten. Ein Drogentest fiel positiv aus. Der Fahrer gab an, zwei Tage zuvor Cannabis konsumiert zu haben. Die Polizei ordnete eine Blutentnahme an und unterband die Weiterfahrt. Den 16-Jährigen erwarten nun ein mittleres dreistelliges Bußgeld, Punkte im Fahreignungsregister und ein Fahrverbot. (PI Krumbach)"
+    ],
+    "case_key": "d07a5052f38d1def",
+    "case_ordinal": 28,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "d07a5052f38d1def53d73c31f8659127ce187bb4dafa7b9767581aaa281f06e2",
+    "guid": "urn:polizei-bayern:112267:d07a5052f38d1def",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "Fahrt unter Drogeneinfluss"
+  },
+  {
+    "body": [
+      "Feierlichkeit endet in Körperverletzung",
+      "SENDEN. Bereits am Abend des 26.11.2026 endete eine Hochzeitsfeier im Sendener Ortsteil Hittistetten in einer handgreiflichen Auseinandersetzung. Als drei Damen im Alter zwischen 37 und 42 Jahren die Feier bereits verließen, gerieten diese aus bislang noch unbekannten Gründen in Streit, in dessen Verlauf die Beteiligten aufeinander einschlugen. Während der hinzugeeilte Ehemann einer Beteiligten sich ebenfalls handgreiflich am Geschehen beteiligte, versuchte ein 14-Jähriger offenbar, die Streitenden zu trennen, und wurde dabei von einer Beteiligten in den Unterarm gebissen. Die Beteiligten zogen sich jeweils leichte Verletzungen zu. Die Klärung der Ursache des Streites sowie die Ermittlung der einzelnen Tathandlungen aller Beteiligten sind jetzt Bestandteil der polizeilichen Ermittlungen. (PSt Senden)"
+    ],
+    "case_key": "7bcd27c05bf61846",
+    "case_ordinal": 37,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "7bcd27c05bf618463620daaaa85752a5754154004141f6c7f6642b0a39303d70",
+    "guid": "urn:polizei-bayern:112267:7bcd27c05bf61846",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112267/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796049300,
+    "source_id": "112267",
+    "source_title": "PP SWS | Pressemeldungen vom 30.11.2026",
+    "title": "Feierlichkeit endet in Körperverletzung"
+  },
+  {
+    "body": [
+      "ROTH. (997) Am Sonntagabend (29.11.2026) überfiel ein bislang Unbekannter eine Frau auf deren Firmengelände in Roth (Lkrs. Roth) und raubte eine bislang noch unbekannte Höhe Bargeld. Die Kriminalpolizei Schwabach ermittelt und bittet um Zeugenhinweise.",
+      "Die Geschädigte befand sich gegen 20:35 Uhr auf dem Hof ihres Firmengeländes in der Heidenbergstraße (Orsteil Pfaffenhofen), als ihr ein unbekannter Mann gegenübertrat und die Verkaufseinnahmen forderte. Hierbei hielt er ein Messer in der Hand.",
+      "Die Geschädigte übergab daraufhin Bargeld in noch nicht verifizierbarer Höhe in einem grünen Beutel, woraufhin der Täter in unbekannte Richtung flüchtete.",
+      "Eine unmittelbar eingeleitete Fahndung unter Einbeziehung eines Polizeihubschraubers blieb bislang ergebnislos.",
+      "Beschreibung des Täters:\n\nmännlich, ca. 175 bis 180 cm groß, dunkel gekleidet. Er war im Gesicht vermummt (schwarz), hatte eine raue Stimme und sprach akzentfrei deutsch.",
+      "Das Fachkommissariat der Schwabacher Kriminalpolizei hat die Ermittlungen übernommen und bittet um Zeugenhinweise. Personen, die auffällige Beobachtungen gemacht haben, einen Mann, auf den die Beschreibung passt im Umfeld gesehen haben oder sonstige Hinweise geben können, werden gebeten, sich mit dem Kriminaldauerdienst unter der Rufnummer 0911 2112-3333 in Verbindung zu setzen.",
+      "Erstellt durch: Janine Mendel"
+    ],
+    "case_key": "f08e5b21755e653b",
+    "case_ordinal": 0,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "85d9f40bd5068c6018ec5f7e883069114118a6afe38f4a95506b8476519ab609",
+    "guid": "urn:polizei-bayern:112286:f08e5b21755e653b",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112286/index.html",
+    "organization": "Polizeipräsidium Mittelfranken",
+    "published_ts": 1796045400,
+    "source_id": "112286",
+    "source_title": "Raubüberfall in Roth – Zeugen gesucht",
+    "title": "Raubüberfall in Roth – Zeugen gesucht"
+  },
+  {
+    "body": [
+      "NEUBURG AM INN, LKR. PASSAU. Bei einer Kontrolle eines Mercedes durch die Grenzpolizeiinspektion Passau am Freitag, 27.11.2026, wurden rund zwei Kilogramm Cannabis sichergestellt. Gegen einen 28-jährigen Tatverdächtigen wird unter anderem wegen des Verdachts der Einfuhr von Cannabis in nicht geringer Menge ermittelt.",
+      "Gegen 19:55 Uhr wurde der Mercedes auf einer Staatsstraße im Bereich Neuburg am Inn einer Kontrolle unterzogen. Dabei wurden im Kofferraum in einem großen schwarzen Müllbeutel mehrere eingeschweißte Kunststoffbeutel mit Marihuanadolden aufgefunden. Nach der Sicherstellung wurde eine Gesamtmenge von rund zwei Kilogramm festgestellt.",
+      "Der 28-jährige deutsche Fahrzeuginsasse wurde nach Abschluss der kriminalpolizeilichen Maßnahmen entlassen.",
+      "Die weiteren Ermittlungen, unter anderem wegen des Verdachts der Einfuhr von Cannabis in nicht geringer Menge, werden durch das Fachkommissariat der Kriminalpolizeiinspektion Passau geführt.",
+      "Medienkontakt: Polizeipräsidium Niederbayern, PKin Gibis, Tel.: 09421/ 868-1015\n\nVeröffentlicht: 30.11.2026, 13:00 Uhr"
+    ],
+    "case_key": "e26c2efe6d9d6cdb",
+    "case_ordinal": 0,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "d1d6db86d8fe877c09fbbfc97b1d594ea33ec4d36e175ce0bc451ee12460ca6b",
+    "guid": "urn:polizei-bayern:112272:e26c2efe6d9d6cdb",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112272/index.html",
+    "organization": "Polizeipräsidium Niederbayern",
+    "published_ts": 1796039760,
+    "source_id": "112272",
+    "source_title": "Niederbayern: Rund zwei Kilogramm Cannabis bei Kontrolle sichergestellt",
+    "title": "Niederbayern: Rund zwei Kilogramm Cannabis bei Kontrolle sichergestellt"
+  },
+  {
+    "body": [
+      "Gemeinsame Presseerklärung des Polizeipräsidiums Oberfranken und der Staatsanwaltschaft Coburg",
+      "COBURG. Am vergangenen Montag haben Kriminalbeamte aus Coburg einen 22-jährigen Syrer festgenommen. Auf Antrag der Staatsanwaltschaft Coburg befindet sich der Mann in Untersuchungshaft.",
+      "Die Ermittlungen der Kriminalpolizei Coburg im Zusammenhang mit Rauschgiftdelikten ergaben seit September wiederholt Hinweise darauf, dass der 22-Jährige Betäubungsmittel bezogen habe. Bei Durchsuchungen und Kontrollen fanden die Beamten in den vergangenen Wochen verschiedene illegale Substanzen, darunter Marihuana, Ecstasy, Kokain, Methamphetamin sowie verschreibungspflichtige Opiate.",
+      "Zudem liegt dem Beschuldigten zur Last, an meist jugendliche Konsumenten verschreibungspflichtige Medikamente, insbesondere Schmerzmittel, abgegeben zu haben.",
+      "Aufgrund der Vielzahl an Hinweisen und der Schwere der Vorwürfe nahmen die Beamten der Kripo Coburg den Verdächtigen am vergangenen Montag in seiner Wohnung fest. Ein Ermittlungsrichter erließ am Dienstag Haftbefehl wegen eines Verbrechens gegen das Betäubungsmittelgesetz. Der 22-Jährige befindet sich in einer Justizvollzugsanstalt."
+    ],
+    "case_key": "016f25923eef8043",
+    "case_ordinal": 0,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "28c1171804cf5d1c58a9914ca62733be6b9a345cfae931e4b22eed4a7716480d",
+    "guid": "urn:polizei-bayern:112269:016f25923eef8043",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112269/index.html",
+    "organization": "Polizeipräsidium Oberfranken",
+    "published_ts": 1796037420,
+    "source_id": "112269",
+    "source_title": "Mutmaßlicher Drogenhändler in Coburg festgenommen",
+    "title": "Mutmaßlicher Drogenhändler in Coburg festgenommen"
+  },
+  {
+    "body": [
       "STRAUBING. Am Samstagsmorgen (28.11.2026) soll ein 28-Jähriger seine Lebensgefährtin mit einem Messer attackiert und dabei tödlich verletzt haben. Staatsanwaltschaft und Kriminalpolizei ermitteln gegen den 28-Jährigen aufgrund des dringenden Verdachts des Mordes.",
       "Dem derzeitigen Stand der Ermittlungen nach gerieten der Mann und die Frau aus bislang unbekannten Gründen um kurz nach 09:00 Uhr in seiner Wohnung im Straubinger Südwesten in Streit. Dabei soll der 28-jährige Deutschrusse ein Messer ergriffen und damit seine 23-jährige Lebensgefährtin, ebenfalls deutsch-russisch, attackiert haben. Dadurch wurde sie schwer im Bereich des Oberkörpers verletzt.",
       "Nach Erstversorgung vor Ort wurde die Frau unter laufender Reanimation in ein umliegendes Krankenhaus eingeliefert. Dort erlag sie ihren Verletzungen.",
@@ -10517,347 +10845,5 @@
     "source_id": "109693",
     "source_title": "Medieninformation der Polizei München vom 09.10.2026",
     "title": "1606. Festnahme eines Tatverdächtigen nach Betäubungsmittelhandel – Westend"
-  },
-  {
-    "body": [
-      "1607. Versuchtes Raubdelikt; eine Person verletzt – Schwanthalerhöhe",
-      "Am Donnerstag, 08.10.2026, gegen 21:30 Uhr, passierte ein 49-Jähriger mit irakischer Staatsangehörigkeit und Wohnsitz in Nordrhein-Westfalen eine Grünanlage. Dabei führte er eine Umhängetasche mit sich. Dem 49-Jährigen näherte sich ein bislang unbekannter Täter und schlug ihm unvermittelt gegen den Hinterkopf.",
-      "Im weiteren Verlauf entstand eine körperliche Auseinandersetzung zwischen dem unbekannten Täter und dem 49-Jährigen, um die Umhängetasche. Während dessen wurde der 49-Jährige durch ein vom Täter mitgeführten spitzen Gegenstand an mehreren Körperstellen verletzt.",
-      "Nachdem der 49-Jährige begann, um Hilfe zu schreien, ließ der Täter von ihm ab und flüchtete ohne Tatbeute in unbekannte Richtung. Daraufhin sprach der 49-Jährige eine unbeteiligte Person an, um für ihn den Notruf abzusetzen. Umfangreiche Fahndungsmaßnahmen der Münchner Polizei erbrachten bislang keine Hinweise auf den Täter.",
-      "Der 49-Jährige musste zur weiteren Behandlung vom Rettungsdienst in ein Krankenhaus gebracht werden.",
-      "Das Kommissariat 21 hat die weiteren Ermittlungen übernommen.",
-      "Der Täter wurde wie folgt beschrieben:\n\nMännlich, 24-26 Jahre alt, ca. 170-175 cm groß, afrikanisches Erscheinungsbild, kurze schwarze Haare, kurzer schwarzer Dreitagebart; er trug eine lange braune Hose, schwarzes T-Shirt, schwarze Einweghandschuhe an beiden Händen; er war mit einem Messer bewaffnet",
-      "Zeugenaufruf:\n\nWer hat im angegebenen Zeitraum im Bereich der Westendstraße, Theresienhöhe, Schießstättstraße und Schwanthalerstraße (Schwanthalerhöhe) Wahrnehmungen gemacht, die im Zusammenhang mit diesem Vorfall stehen könnten?",
-      "Personen, die sachdienliche Hinweise geben können, werden gebeten, sich mit dem Polizeipräsidium München, Kommissariat 21, Tel. 089 2910-0, oder jeder anderen Polizeidienststelle in Verbindung zu setzen."
-    ],
-    "case_key": "1607",
-    "case_ordinal": 6,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "dc8ce17cd62c9f481008f8afab3349340362b73ef537b627d2cc8caa383ad978",
-    "guid": "urn:polizei-bayern:109693:1607",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109693/index.html",
-    "organization": "Polizeipräsidium München",
-    "published_ts": 1791539400,
-    "source_id": "109693",
-    "source_title": "Medieninformation der Polizei München vom 09.10.2026",
-    "title": "1607. Versuchtes Raubdelikt; eine Person verletzt – Schwanthalerhöhe"
-  },
-  {
-    "body": [
-      "NIEDERBAYERN, WUPPERTAL, WERDOHL, ÜBACH-PALENBERG, FINNENTROP, BERGNEUSTADT, ALSDORF, VIERSEN, REMSCHEID, LÜNEN, KÖLN, KREIS DÜREN, LEVERKUSEN, GLADBECK, GELSENKIRCHEN, KAARST, DÜSSELDORF, BERLIN, LKR. FRIESLAND, ROTTERDAM (NL).",
-      "Im Rahmen der groß angelegten internationalen Durchsuchungsaktion am Mittwoch (07.10.2026) konnten deutsche und niederländische Ermittler wichtige Ermittlungserfolge erzielen. Drei Tatverdächtige wurden festgenommen. Zudem konnten zunächst mehrere Fahrzeuge, Gold sowie ein hoher fünfstelliger Eurobetrag sichergestellt werden. Die Durchsuchungsmaßnahmen dauerten am Mittwoch noch an.",
-      "Bezugsmeldung: Verdacht der Geldwäsche und Goldschmuggel - Großangelegte bundesweite und internationale Durchsuchungsmaßnahmen gegen mutmaßlich organisierte Tätergruppierung",
-      "Nach Abschluss der Durchsuchungsmaßnahmen konnten nach derzeitigem Stand insgesamt folgende Gegenstände sichergestellt werden:",
-      "hoher fünfstelliger Eurobetrag",
-      "ca. 76 kg Schmelzgold-/silberbarren",
-      "7 kg Gold",
-      "1,8 kg Schmuck",
-      "1,3 kg Goldbarren",
-      "9,7 kg Silbermünzen",
-      "4 Fahrzeuge mit professionell verbauten Schmuggelverstecken",
-      "15 weitere Fahrzeuge",
-      "Tat-/Schmugglerbekleidung",
-      "zahlreiche digitale Datenträger und schriftliche Unterlagen.",
-      "Die weiteren Ermittlungen und Auswertungen der Durchsuchungsergebnisse dauern nach wie vor an.",
-      "Es gilt die Unschuldsvermutung.",
-      "Ergänzende Presseauskünfte werden ausschließlich durch die Staatsanwaltschaft Köln (Staatsanwalt Sengöz) erteilt.\n\nKontaktdaten: pressestelle@sta-koeln.nrw.de oder 0221-477-4552.",
-      "Veröffentlicht. 08.10.2026, 16:00 Uhr, PKin Gibis"
-    ],
-    "case_key": "c8471ea74fb7068c",
-    "case_ordinal": 0,
-    "categories": [
-      "Organisierte Kriminalität"
-    ],
-    "content_hash": "04d22fe879d617927659cf821a7464a0e3cfd538ec584a61bb68a7ae5a891af8",
-    "guid": "urn:polizei-bayern:109665:c8471ea74fb7068c",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109665/index.html",
-    "organization": "Polizeipräsidium Niederbayern",
-    "published_ts": 1791467820,
-    "source_id": "109665",
-    "source_title": "Verdacht der Geldwäsche und Goldschmuggel - Großangelegte bundesweite und internationale Durchsuchungsmaßnahmen – 1. Nachtragsmeldung",
-    "title": "Verdacht der Geldwäsche und Goldschmuggel - Großangelegte bundesweite und internationale Durchsuchungsmaßnahmen – 1. Nachtragsmeldung"
-  },
-  {
-    "body": [
-      "Innenstadt– Am Mittwoch (07.10.2026) kam es gegen 22.30 Uhr in der Bahnhofstraße zu einer körperlichen Auseinandersetzung zwischen mehreren Männern.",
-      "Ein 18-jähriger Mann hielt sich mit seinem bislang unbekannten männlichen Begleiter vor einer Bar auf. Dort trafen sie auf eine Gruppe Männer im Alter von 20 bis 49 Jahren. Zwischen den beiden Personengruppen entstand ein verbaler Streit, welcher in einer körperlichen Auseinandersetzung endete.",
-      "Im Zuge der Auseinandersetzung wurde der 18-jährige Mann durch mehrere Kontrahenten geschlagen und getreten. Er erlitt leichte Verletzungen. Auch ein 44-Jähriger wurde leicht verletzt und wurde im weiteren Verlauf in ein Krankenhaus gebracht.",
-      "Die Polizei ermittelt nun wegen gefährlicher Körperverletzung, vorsätzlicher Körperverletzung und Beleidigung gegen mehrere beteiligte Männer, sowie einen bislang unbekannten Täter. Der genaue Geschehensablauf muss noch ermittelt werden.",
-      "Die namentlich bekannten beteiligten Männer besitzen die türkische Staatsangehörigkeit. Einer der Beteiligten, der 18-jährige Mann, besitzt zusätzlich die deutsche Staatsangehörigkeit."
-    ],
-    "case_key": "eaf43568e3292fec",
-    "case_ordinal": 1,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "3c9e2bdad9b9eeef26abccea131231fba90de5c33bb04d064c3764f8e6457dc5",
-    "guid": "urn:polizei-bayern:109662:eaf43568e3292fec",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109662/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1791461460,
-    "source_id": "109662",
-    "source_title": "Medieninfo Nordschwaben - 08.10.2026",
-    "title": "Innenstadt– Am Mittwoch (07.10.2026) kam es gegen 22.30 Uhr in der Bahnhofstraße zu einer körperlichen Auseinandersetzung zwischen mehreren Männern."
-  },
-  {
-    "body": [
-      "Pfersee– Am Mittwoch (07.10.2026) griff ein bislang unbekannter Mann gegen 16.45 Uhr einen dreijährigen Jungen an einem Spielplatz in der Deutschenbaurstraße an.",
-      "Der Unbekannte fühlte sich offenbar durch das Verhalten des Dreijährigen gestört. Er griff den Jungen am Hals und stieß ihn um. Nach einem kurzen Wortgefecht mit der 30-jährigen Mutter des Jungen verließ der Mann den Spielplatz. Der Junge blieb unverletzt, erlitt jedoch leichte Schmerzen.",
-      "Die Polizei ermittelt nun wegen Körperverletzung gegen einen bislang unbekannten Mann. Hinweise nimmt die Polizeiinspektion Augsburg West unter der Telefonnummer 0821/323-2510 entgegen.",
-      "Der dreijährige Junge und seine 30-jährige Mutter besitzen die syrische Staatsangehörigkeit."
-    ],
-    "case_key": "783481a54b7572a6",
-    "case_ordinal": 5,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "e9da98846ef7eb306ad33bb10e863998597dbca5214fc6a9bd9482cad032215f",
-    "guid": "urn:polizei-bayern:109662:783481a54b7572a6",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109662/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1791461460,
-    "source_id": "109662",
-    "source_title": "Medieninfo Nordschwaben - 08.10.2026",
-    "title": "Pfersee– Am Mittwoch (07.10.2026) griff ein bislang unbekannter Mann gegen 16.45 Uhr einen dreijährigen Jungen an einem Spielplatz in der Deutschenbaurstraße an."
-  },
-  {
-    "body": [
-      "Antonsviertel– Am Donnerstagvormittag (08.10.2026) wurde der Polizei mitgeteilt, dass aus einer Apartmentwohnung bei einem Hochhaus in der Imhofstraße Schüsse zu hören waren.",
-      "Die Polizei fuhr die Einsatzörtlichkeit mit starken Kräften an und konnte ermitteln, dass es sich beim Bewohner des Apartments um einen 29-jährigen Mann handelt. Dieser konnte beim Betreten des Anwesens im Flur einer höhergelegenen Etage angetroffen werden. Die Beamten fixierten den Mann und entdeckten beim Betreten seiner Wohnung einen Schreckschussrevolver.",
-      "Ein Richter ordnete die Durchsuchung der Wohnung des Mannes an. Dabei fanden die Beamten zum Revolver passende Munition und Betäubungsmittel.",
-      "Die Polizei ermittelt nun gegen den 29-jährigen Mann wegen Verstößen gegen das Waffengesetz und gegen das Betäubungsmittelgesetz.",
-      "Der 29-Jährige besitzt die deutsche Staatsangehörigkeit."
-    ],
-    "case_key": "2e3f469acc00036d",
-    "case_ordinal": 6,
-    "categories": [
-      "Gewaltdelikt",
-      "Drogendelikt"
-    ],
-    "content_hash": "fc9bc4b382e692f6fb0e0693e799570310a559f1f291a8c93b7e2b9ce5f94170",
-    "guid": "urn:polizei-bayern:109662:2e3f469acc00036d",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109662/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1791461460,
-    "source_id": "109662",
-    "source_title": "Medieninfo Nordschwaben - 08.10.2026",
-    "title": "Antonsviertel– Am Donnerstagvormittag (08.10.2026) wurde der Polizei mitgeteilt, dass aus einer Apartmentwohnung bei einem Hochhaus in der Imhofstraße Schüsse zu hören waren."
-  },
-  {
-    "body": [
-      "EBERSBERG. Seit dem 01.10.2026 ist Christian Schneider neuer Leiter der Polizeiinspektion Ebersberg. Der Polizeioberkommissar (POK) leitet die Inspektion nun im Rahmen des Förderverfahrens für den Aufstieg in die 4. Qualifikationsebene für die nächsten sechs Monate. Der 36-jährige Münchner freut sich über die damit verbundene Chance und auf die Zusammenarbeit mit den Ebersberger Kolleginnen und Kollegen.",
-      "Nach seiner Einstellung im Jahr 2008 führte der Karriereweg den 36-jährigen Christian Schneider zum Polizeipräsidium München. Während seiner fast zehnjährigen Zeit bei den Dienststellen in Neuhausen und Laim konnte er wertvolle Erfahrungen im polizeilichen Einzeldienst sammeln. Nach dem Studium für die Ämter ab der 3. Qualifikationsebene (QE) an der Hochschule für den öffentlichen Dienst – Fachbereich Polizei - wechselte POK Schneider im Oktober 2022 zum Rauschgifteinsatzkommando des Bayerischen Landeskriminalamts. Hier lernte er die kriminalpolizeilichen Tätigkeiten im Zusammenhang mit der Bekämpfung der Rauschgiftkriminalität kennen. Ende 2023 wechselte der zweifache Familienvater in das Staatsministerium des Inneren, für Sport und Integration, wo er knapp zweieinhalb Jahre tätig war. Dort begann er auch das Förderverfahren für die Ämter ab der 4. QE. Auf seinem bisherigen Berufsweg durfte POK Schneider viele Erfahrungen sammeln, die er bis heute nicht missen möchte. Für die nächsten sechs Monate hat er nun die Möglichkeit, die Geschicke der PI Ebersberg zu lenken und sich als Dienststellenleiter unter Beweis zu stellen. Hier trägt er nun zusammen mit dem stellvertretenden Dienststellenleiter, Polizeihauptkommissar Stephan Raab, die Personalverantwortung für circa 60 Bedienstete und ist für die Sicherheit von ca. 67.000 Einwohnern der im Dienstbereich befindlichen 14 Gemeinden zuständig.",
-      "„Ich freue mich sehr auf die neue Aufgabe und auf die Zusammenarbeit mit dem gesamten Team der Polizeiinspektion Ebersberg. Eine erfolgreiche Dienststellenleitung ist aus meiner Sicht vor allem eine gemeinsame Aufgabe. Der offene Austausch, gegenseitige Unterstützung und ein positives Miteinander sind mir dabei besonders wichtig“, so POK Schneider.",
-      "Sein Vorgänger, Andreas Petermeier, wechselte zum 01.06.2026 als stellvertretender Dienststellenleiter zur Kriminalpolizeiinspektion Erding, nachdem der 47-Jährige die Polizeiinspektion in Ebersberg zwei Jahre lang erfolgreich geleitet hatte."
-    ],
-    "case_key": "6193305437adef42",
-    "case_ordinal": 0,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "2b663ad660022cd6462ae5cc80a035c5ded51eeaacb1da084014550ba9adb9f8",
-    "guid": "urn:polizei-bayern:109657:6193305437adef42",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109657/index.html",
-    "organization": "Polizeipräsidium Oberbayern Nord",
-    "published_ts": 1791457980,
-    "source_id": "109657",
-    "source_title": "Polizeioberkommissar Schneider übernimmt vorrübergehend die Leitung der PI Ebersberg",
-    "title": "Polizeioberkommissar Schneider übernimmt vorrübergehend die Leitung der PI Ebersberg"
-  },
-  {
-    "body": [
-      "1598. Festnahme eines Tatverdächtigen aufgrund eines versuchten Tötungsdeliktes – Schwabing",
-      "-siehe Medieninformation vom 05.10.2026, Nr. 1582",
-      "Wie bereits berichtet, wurde am Sonntag, 04.10.2026, gegen 01:45 Uhr, von Passanten ein schwer verletzter 21-jähriger Deutscher aus München im Bereich des Scheidplatzes an einer Bushaltestelle aufgefunden und anschließend intensivmedizinisch behandelt. Der Mann hatte Stichverletzungen erlitten.",
-      "Die Ermittlungen wurden noch vor Ort vom Kommissariat 11 übernommen. Im Rahmen der akribisch geführten Ermittlungen konnte ein 18-jähriger slowakischer Staatsangehöriger mit Wohnsitz in München als Tatverdächtiger ermittelt werden.",
-      "Auf Antrag der zuständigen Staatsanwaltschaft München I erließ das Amtsgericht München zwischenzeitlich einen Haftbefehl u.a. wegen versuchten Totschlags. Am Mittwoch, 07.10.2026, gegen 11:00 Uhr, konnte der Tatverdächtige durch Kräfte der Zielfahndung des Polizeipräsidiums München widerstandslos festgenommen werden.",
-      "Der Tathintergrund ist weiterhin Gegenstand der Ermittlungen. Der 21-Jährige und der 18-Jährige sind allerdings einander bekannt und gehören demselben Freundeskreis an."
-    ],
-    "case_key": "1598",
-    "case_ordinal": 13,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "2d402ffabf9788ba0ad0501c52991b4072a04b1045131175b52aabe526c85b3f",
-    "guid": "urn:polizei-bayern:109654:1598",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109654/index.html",
-    "organization": "Polizeipräsidium München",
-    "published_ts": 1791455940,
-    "source_id": "109654",
-    "source_title": "Medieninformation der Polizei München vom 08.10.2026",
-    "title": "1598. Festnahme eines Tatverdächtigen aufgrund eines versuchten Tötungsdeliktes – Schwabing"
-  },
-  {
-    "body": [
-      "1599. Tätlicher Angriff auf Vollstreckungsbeamte – Ludwigsvorstadt",
-      "Am Mittwoch, 07.10.2026, gegen 21:35 Uhr, kontrollierten zivile Polizeibeamte einen 25-Jährigen mit türkischer Staatsangehörigkeit und Wohnsitz im Landkreis Landsberg a. Lech in der Schützenstraße.",
-      "Im Rahmen der Personenkontrolle verhielt sich der 25-Jährige zunächst verbal aggressiv. Im weiteren Verlauf griff er einen der eingesetzten Polizeibeamten tätlich an. Als der 25-Jährige daraufhin festgenommen werden sollte, griff er auch den zweiten Polizeibeamten an.",
-      "Während der Festnahme kamen zwei bislang unbekannte und an der Kontrolle nicht beteiligten Personen, hinzu und griffen ebenfalls die Polizeibeamten an. Im Anschluss flüchteten die drei Beteiligten.",
-      "Im Rahmen der sofort eingeleiteten Fahndung, an der mehr als 15 Streifen beteiligt waren, konnte der 25-Jährige im Bereich der Prielmayerstraße und der Luitpoldstraße festgenommen werden. Auch hier leistete er Widerstand.",
-      "Er wurde wegen einer gefährlichen Körperverletzung und eines tätlichen Angriffs auf Polizeibeamte angezeigt.",
-      "Nach Abschluss der polizeilichen Maßnahmen wurde der 25-Jährige der Haftanstalt des Polizeipräsidiums München überstellt. Im Laufe des heutigen Tages wird er zur Klärung der Haftfrage einem Ermittlungsrichter vorgeführt.",
-      "Beide Polizeibeamte wurden bei dem Angriff verletzt und waren anschließend nicht mehr dienstfähig.",
-      "Die weiteren Ermittlungen hat das Kommissariat 24 übernommen.",
-      "Die flüchtigen Täter wurden wie folgt beschrieben:",
-      "Täter 1:\n\nMännlich, ca. 175 cm groß; dunkel gekleidet",
-      "Täter 2:\n\nMännlich, südeuropäisches Erscheinungsbild; blaues T-Shirt, lange Hose",
-      "Zeugenaufruf:\n\nWer hat im angegebenen Zeitraum im Bereich der Schützenstraße Wahrnehmungen gemacht, die im Zusammenhang mit diesem Vorfall stehen könnten?",
-      "Personen, die sachdienliche Hinweise geben können, werden gebeten, sich mit dem Polizeipräsidium München, Kommissariat 24, Tel. 089 2910-0, oder jeder anderen Polizeidienststelle in Verbindung zu setzen."
-    ],
-    "case_key": "1599",
-    "case_ordinal": 14,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "2128d9741f0badc42da0cdb703d41cc0678f9dd600f75cd0f29ac751e0631849",
-    "guid": "urn:polizei-bayern:109654:1599",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109654/index.html",
-    "organization": "Polizeipräsidium München",
-    "published_ts": 1791455940,
-    "source_id": "109654",
-    "source_title": "Medieninformation der Polizei München vom 08.10.2026",
-    "title": "1599. Tätlicher Angriff auf Vollstreckungsbeamte – Ludwigsvorstadt"
-  },
-  {
-    "body": [
-      "Tätlicher Angriff auf Polizeibeamtin",
-      "KEMPTEN. Am Mittwoch, 07.10.2026, gegen 22:00 Uhr, kontrollierten Polizeibeamte einen 77-jährigen Pkw-Fahrer, der zuvor durch unsichere Fahrweise im Stadtgebiet aufgefallen war. Der Mann fuhr Schlangenlinien und missachtete eine rote Ampel. Bei der Kontrolle stellte sich heraus, dass er offenbar seit mehreren Stunden gemeinsam mit seiner 75-jährigen Ehefrau orientierungslos in Kempten unterwegs war. Nach den polizeilichen Maßnahmen widersetzte sich der 77-Jährige der Untersagung der Weiterfahrt und schlug einer Polizeibeamtin mehrfach auf die Hand. Die Beamten fixierten den Mann daraufhin. Die Beamtin erlitt leichte Verletzungen, konnte ihren Dienst jedoch fortsetzen. Ein Taxi brachte das Ehepaar anschließend nach Hause. Dort erkannte das Ehepaar das eigene Haus zunächst nicht, weshalb der Taxifahrer erneut helfen musste. Den 77-Jährigen erwarten mehrere Strafanzeigen. Außerdem informierte die Polizei die Fahrerlaubnisbehörde. (VPI Kempten)"
-    ],
-    "case_key": "130a1520d1321384",
-    "case_ordinal": 9,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "130a1520d132138450befe07cd08065c894dd263655b66b8536444e10cd6edbb",
-    "guid": "urn:polizei-bayern:109653:130a1520d1321384",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109653/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791453900,
-    "source_id": "109653",
-    "source_title": "PP SWS | Pressemeldungen vom 08.10.2026",
-    "title": "Tätlicher Angriff auf Polizeibeamtin"
-  },
-  {
-    "body": [
-      "Drogen im Straßenverkehr",
-      "BURGAU. Am Mittwochmittag kontrollierte eine Streife der Polizeiinspektion Burgau einen 56-jährigen Fahrzeugführer in der Dieselstraße. Dabei stellten die Beamten Hinweise auf einen vorausgegangenen Drogenkonsum fest. Ein Drogentest verlief positiv. Die Polizei ordnete eine Blutentnahme an und untersagte dem Mann die Weiterfahrt. Er muss mit einem mittleren dreistelligen Bußgeld, Punkten im Verkehrszentralregister und einem Fahrverbot rechnen. (PI Burgau)"
-    ],
-    "case_key": "f4408e1a1fd14868",
-    "case_ordinal": 34,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "f4408e1a1fd148683c314d73980bc1565d7a87d3ef4272729439eacc7af0725e",
-    "guid": "urn:polizei-bayern:109653:f4408e1a1fd14868",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109653/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791453900,
-    "source_id": "109653",
-    "source_title": "PP SWS | Pressemeldungen vom 08.10.2026",
-    "title": "Drogen im Straßenverkehr"
-  },
-  {
-    "body": [
-      "Kleintransporterfahrer unter Drogeneinfluss",
-      "LEIPHEIM. Am Mittwoch, 07.10.2026, am Vormittag, kontrollierte eine Streife der Verkehrspolizeiinspektion Günzburg einen Kleintransporter mit einem 35-jährigen polnischen Fahrer. Bei dem Mann stellten die Beamten drogentypische Auffälligkeiten fest. Ein Drogentest ergab Hinweise auf Amphetamin. Der Fahrer räumte ein, regelmäßig Betäubungsmittel zu konsumieren. Die Polizei ordnete eine Blutentnahme an und untersagte die Weiterfahrt. Zudem wurde eine Sicherheitsleistung im mittleren dreistelligen Bereich erhoben. Sollte die Blutuntersuchung den Verdacht bestätigen, muss der Fahrer mit einem einmonatigen Fahrverbot rechnen. Die Polizei ermittelt nun wegen des Verdachts des Fahrens unter Drogeneinfluss gegen den 35-jährigen Fahrer. (VPI Günzburg)"
-    ],
-    "case_key": "115d58e80caf6ebe",
-    "case_ordinal": 36,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "115d58e80caf6ebeb283a8181dc0ed97a4975d5771d2189144cd30428286f771",
-    "guid": "urn:polizei-bayern:109653:115d58e80caf6ebe",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109653/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791453900,
-    "source_id": "109653",
-    "source_title": "PP SWS | Pressemeldungen vom 08.10.2026",
-    "title": "Kleintransporterfahrer unter Drogeneinfluss"
-  },
-  {
-    "body": [
-      "Drogenfahrt mit E-Scooter",
-      "GÜNZBURG. Am Mittwoch, 07.10.2026, am Nachmittag, kontrollierten Beamte der Polizei Günzburg einen 43-jährigen Mann, der mit einem E-Scooter auf der Heidenheimer Straße unterwegs war. Dabei stellten die Beamten fest, dass der Mann unter dem Einfluss von Betäubungsmitteln stand. Er räumte den Konsum am Vortag ein. Die Polizei ordnete eine Blutentnahme an und untersagte die Weiterfahrt. Den Mann erwarten ein Bußgeld im mittleren dreistelligen Bereich, Punkte im Verkehrszentralregister und ein Fahrverbot von mindestens einem Monat. (PI Günzburg)"
-    ],
-    "case_key": "59c672f791b518fe",
-    "case_ordinal": 45,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "59c672f791b518fed6380830bccd5bd3c74f3d525d1b8875524dcd67bd2382b2",
-    "guid": "urn:polizei-bayern:109653:59c672f791b518fe",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109653/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791453900,
-    "source_id": "109653",
-    "source_title": "PP SWS | Pressemeldungen vom 08.10.2026",
-    "title": "Drogenfahrt mit E-Scooter"
-  },
-  {
-    "body": [
-      "OBERDING, LKRS.ERDING.Nach einer möglichen Raubtiersichtung in der vergangenen Nacht führt die Polizei in enger Abstimmung mit dem Landratsamt Erding die weiteren Untersuchungen durch.",
-      "Am späten Abend des gestrigen Tages hatte ein Jäger auf seinem Nachtsichtgerät eine Großkatze erkannt und die Polizei informiert. Die gefertigten Bildaufnahmen wurden noch in der Nacht einem Experten vorgelegt, der davon ausgeht, dass es sich bei dem Tier um einen Puma handeln könnte.",
-      "Derzeit laufen umfangreiche Maßnahmen zur Ermittlung der Herkunft des Tieres. Zudem wird versucht, Hinweise auf den Aufenthaltsort der Katze in dem weitläufigen Waldgebiet unter anderem auch durch den Einsatz eines Polizeihubschraubers, einer Vielzahl von Einsatzkräften sowie polizeilicher Drohnen zu erlangen.",
-      "Spaziergänger werden gebeten, Hunde an die Leine zu nehmen und auffällige Beobachtungen unmittelbar an die Polizei unter der Notrufnummer 110 zu melden."
-    ],
-    "case_key": "6fd69676f9292378",
-    "case_ordinal": 0,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "22108f1ddf7c19bef02b9718ddc3432184dc68cf7f053b58dbdad2415c76a9a1",
-    "guid": "urn:polizei-bayern:109622:6fd69676f9292378",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109622/index.html",
-    "organization": "Polizeipräsidium Oberbayern Nord",
-    "published_ts": 1791382620,
-    "source_id": "109622",
-    "source_title": "Mögliche Sichtung einer Großkatze im Naturschutzgebiet Notzinger Moos",
-    "title": "Mögliche Sichtung einer Großkatze im Naturschutzgebiet Notzinger Moos"
-  },
-  {
-    "body": [
-      "Innenstadt- In der Nacht auf Dienstag (06.10.2026) kam es gegen 02.00 Uhr im Bereich der Pilgerhausstraße zu einer körperlichen Auseinandersetzung.",
-      "Zuvor war es am Königsplatz zu einer verbalen Auseinandersetzung zwischen einem 22-jährigen ukrainischen Mann und vier bislang unbekannten Tätern gekommen. Etwa 15 Minuten später trafen die Beteiligten erneut aufeinander. Dabei schlugen die vier Männer den 22-Jährigen. Er erlitt Verletzungen im Gesichtsbereich und musste in ein Krankenhaus gebracht werden.",
-      "Die Polizei ermittelt nun wegen gefährlicher Körperverletzung gegen die vier bislang unbekannten Täter.",
-      "Der 22-jährige Mann besitzt die ukrainische Staatsangehörigkeit.",
-      "Hinweise nimmt die Polizeiinspektion Augsburg Mitte unter der Telefonnummer 0821/323-2110 entgegen."
-    ],
-    "case_key": "5e9ed6f3506437c6",
-    "case_ordinal": 5,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "ccae31de5618f8b69f38a53e72937663c4ab70b453c315bdc5d1cae45a375a46",
-    "guid": "urn:polizei-bayern:109620:5e9ed6f3506437c6",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109620/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1791380580,
-    "source_id": "109620",
-    "source_title": "Medieninfo Nordschwaben - 07.10.2026",
-    "title": "Innenstadt- In der Nacht auf Dienstag (06.10.2026) kam es gegen 02.00 Uhr im Bereich der Pilgerhausstraße zu einer körperlichen Auseinandersetzung."
-  },
-  {
-    "body": [
-      "Innenstadt- Am Dienstag (06.10.2026) war eine 32-jährige Autofahrerin gegen 11.30 Uhr unter Drogeneinfluss in der Schäfflerbachstraße unterwegs.",
-      "Eine Polizeistreife kontrollierte die Frau. Dabei stellten die Beamten Anzeichen für Drogenkonsum fest. Ein freiwilliger Drogentest reagierte positiv auf Kokain. Die Beamten unterbanden die Weiterfahrt, stellten den Fahrzeugschlüssel sicher und veranlassten eine Blutentnahme.",
-      "Die Polizei ermittelt nun wegen eines Verstoßes gegen das Straßenverkehrsgesetz gegen die 32-jährige Autofahrerin.",
-      "Die 32-jährige Frau besitzt die deutsche Staatsangehörigkeit."
-    ],
-    "case_key": "9c1a965e9322e890",
-    "case_ordinal": 10,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "a5c4b550b059447c42f0ad006431b7124cba4967f784d0bc51a745ca308d15d0",
-    "guid": "urn:polizei-bayern:109620:9c1a965e9322e890",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109620/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1791380580,
-    "source_id": "109620",
-    "source_title": "Medieninfo Nordschwaben - 07.10.2026",
-    "title": "Innenstadt- Am Dienstag (06.10.2026) war eine 32-jährige Autofahrerin gegen 11.30 Uhr unter Drogeneinfluss in der Schäfflerbachstraße unterwegs."
   }
 ]
