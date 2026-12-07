@@ -1,6 +1,186 @@
 [
   {
     "body": [
+      "Sicherheit im Straßenverkehr - Zwei Männer berauscht - ein Fahrer ohne Fahrerlaubnis",
+      "STADTGEBIET WÜRZBURG. Die Sicherheit im Straßenverkehr hat für die unterfränkische Polizei eine sehr hohe Priorität. Bei mehreren Verkehrskontrollen am Sonntag und Montag stellten Polizeibeamte in zwei Fällen Fahrzeugführer fest, die dem Sachstand nach unter dem Einfluss von Alkohol und Betäubungsmitteln standen. Ein Fahrer war nicht im Besitz einer Fahrerlaubnis. Die Beamten unterbanden in allen drei Fällen die Weiterfahrt und veranlassten alle notwendigen Maßnahmen."
+    ],
+    "case_key": "8aaabd7e6a6cfe55",
+    "case_ordinal": 11,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "8aaabd7e6a6cfe55b3f91e0a069e0acc256a233edcd16dfc0ad7b2b77c26a89a",
+    "guid": "urn:polizei-bayern:112573:8aaabd7e6a6cfe55",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112573/index.html",
+    "organization": "Polizeipräsidium Unterfranken",
+    "published_ts": 1796644620,
+    "source_id": "112573",
+    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 07.12.2026",
+    "title": "Sicherheit im Straßenverkehr - Zwei Männer berauscht - ein Fahrer ohne Fahrerlaubnis"
+  },
+  {
+    "body": [
+      "Kontrollen am Montag in Lengfeld",
+      "Gegen 00:30 Uhr wurde, ebenfalls \"Am Sonnfeld\", ein 30-jähriger rumänischer Autofahrer kontrolliert, der drogentypische Auffälligkeiten zeigte. Ein freiwilliger Drogenschnelltest erhärtete den Verdacht auf den vorherigen Konsum von Kokain. Auch bei dem 30-Jährigen folgten die Unterbindung der Weiterfahrt und eine Blutentnahme."
+    ],
+    "case_key": "c576d9fdee8e33f9",
+    "case_ordinal": 13,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "c576d9fdee8e33f9973e32ec56ba4dd67eed8ba304f4f560297912e8e24ccc0c",
+    "guid": "urn:polizei-bayern:112573:c576d9fdee8e33f9",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112573/index.html",
+    "organization": "Polizeipräsidium Unterfranken",
+    "published_ts": 1796644620,
+    "source_id": "112573",
+    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 07.12.2026",
+    "title": "Kontrollen am Montag in Lengfeld"
+  },
+  {
+    "body": [
+      "1901. Festnahme eines Tatverdächtigen nach einem versuchten Tötungsdelikt – Laim",
+      "Am Sonntag, 06.12.2026, gegen 07:40 Uhr, kam es in einer Wohnung in München-Laim zu einem Gewaltdelikt. Dabei wurden zwei 59-jährige Männer, beide mit griechischer Staatsangehörigkeit und Wohnsitz in München, durch spitze Gewalteinwirkung verletzt.",
+      "Unbeteiligte Zeugen verständigten den Polizeinotruf 110. Daraufhin wurden mehrere Streifen der Münchner Polizei sowie Einsatzkräfte des Rettungsdienstes zur Einsatzörtlichkeit entsandt. Die beiden Verletzten sowie ein 27-Jähriger mit deutscher Staatsangehörigkeit und ohne festen Wohnsitz in Deutschland wurden in der Wohnung angetroffen.",
+      "Der schwerer verletzte 59-Jährige wurde von den eintreffenden Polizeibeamten und den Einsatzkräften des Rettungsdienstes umgehend erstversorgt und anschließend in ein Münchner Krankenhaus gebracht. Dort wird er intensivmedizinisch behandelt. Sein Zustand ist derzeit stabil. Der zweite 59-Jährige wurde ebenfalls medizinisch versorgt und in ein Münchner Krankenhaus gebracht.",
+      "Vor Ort erhärtete sich der Tatverdacht gegen den 27-Jährigen. Er wurde daraufhin vorläufig festgenommen. Bei der Festnahme leistete er Widerstand, wodurch ein Polizeibeamter leicht verletzt wurde und seinen Dienst nicht fortsetzen konnte. Die drei beteiligten Personen sind einander bekannt.",
+      "Die Münchner Kriminalpolizei führte vor Ort umfangreiche Spurensicherungsmaßnahmen durch. Nach Abschluss der polizeilichen Maßnahmen wurde der Tatverdächtige in die Haftanstalt des Polizeipräsidiums München überstellt.",
+      "Die Hintergründe der Tat sowie das Motiv und der genaue Tatablauf sind derzeit Gegenstand der Ermittlungen des Kommissariats 11."
+    ],
+    "case_key": "1901",
+    "case_ordinal": 0,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "789f3a9127e979241f053409d574cc4d2b0d90b4b68b8a08ffc800c7033c2659",
+    "guid": "urn:polizei-bayern:112602:1901",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112602/index.html",
+    "organization": "Polizeipräsidium München",
+    "published_ts": 1796643120,
+    "source_id": "112602",
+    "source_title": "Medieninformation der Polizei München vom 07.12.2026",
+    "title": "1901. Festnahme eines Tatverdächtigen nach einem versuchten Tötungsdelikt – Laim"
+  },
+  {
+    "body": [
+      "1904. Jugendliche entziehen sich Verkehrskontrolle – Bogenhausen",
+      "Am Sonntag, 06.12.2026, gegen 04:20 Uhr, stellte eine zivile Polizeistreife der Polizeiinspektion 22 in der Cosimastraße zwei Personen fest, die ein Segway schoben, an dem kein Versicherungskennzeichen vorhanden war. Bei den beiden Personen handelte es sich um 14-jährige Deutsche, einer mit Wohnsitz in München und einer mit Wohnsitz im Landkreis München.",
+      "Die Beamten wollten die Jugendlichen einer Kontrolle unterziehen. Diese stiegen auf ihr Fahrzeug und versuchten, zu flüchten. Die Polizeibeamten verfolgten die Jugendlichen und holten sie im Bereich der Ruth-Drexel-Straße ein. Einer der Polizeibeamten stellte sich in den Fahrtweg. Es kam zur Kollision, wodurch der Beamte und die beiden Jugendlichen zu Boden stürzten. Hierbei verletzten sich der Polizeibeamte und der Fahrer des Segways leicht. Der Polizeibeamte konnte seinen Dienst nicht fortsetzen.",
+      "Unmittelbar nach dem Zusammenstoß versuchte der Mitfahrer erneut zu flüchten, konnte aber durch den zweiten Polizeibeamten festgehalten werden. Dabei verletzte sich der Polizeibeamte leicht an der Hand.",
+      "Der Fahrer des Segways wurde wegen gefährlichem Eingriff in den Straßenverkehr, gefährlicher Körperverletzung und tätlichem Angriff auf Vollstreckungsbeamte angezeigt und im Anschluss an die polizeiliche Sachbearbeitung an seine Eltern übergeben.",
+      "Die Münchner Verkehrspolizei hat die weiteren Ermittlungen übernommen."
+    ],
+    "case_key": "1904",
+    "case_ordinal": 3,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "f363fa07a874841f54ec58f747d98ad6a748e019717e39f4a6fe085b62e73924",
+    "guid": "urn:polizei-bayern:112602:1904",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112602/index.html",
+    "organization": "Polizeipräsidium München",
+    "published_ts": 1796643120,
+    "source_id": "112602",
+    "source_title": "Medieninformation der Polizei München vom 07.12.2026",
+    "title": "1904. Jugendliche entziehen sich Verkehrskontrolle – Bogenhausen"
+  },
+  {
+    "body": [
+      "Fahren unter Drogeneinfluss",
+      "BUXHEIM. Am Sonntagabend kontrollierten Polizisten in der Buxacher Straße einen 51-jährigen deutschen Pkw-Fahrer. Der Mann wies drogentypische Auffälligkeiten auf. Ein Drogentest verlief positiv auf Methamphetamin. Die Polizisten ordneten eine Blutentnahme an und unterbanden die Weiterfahrt. Den Fahrer erwarten nun ein mittleres dreistelliges Bußgeld, Punkte im Fahrerlaubnisregister sowie ein Fahrverbot. (PI Memmingen)"
+    ],
+    "case_key": "dd5ed7e2dd4ea789",
+    "case_ordinal": 21,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "dd5ed7e2dd4ea789c09f848d1b1815b65b62a8e56f62cce32939f7f1d27e5e7d",
+    "guid": "urn:polizei-bayern:112599:dd5ed7e2dd4ea789",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112599/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796641200,
+    "source_id": "112599",
+    "source_title": "PP SWS | Pressemeldungen vom 07.12.2026",
+    "title": "Fahren unter Drogeneinfluss"
+  },
+  {
+    "body": [
+      "Körperliche Auseinandersetzung beim Klausentreiben",
+      "TÜRKHEIM. Am Sonntagabend kam es bereits vor Veranstaltungsbeginn zu einer körperlichen Auseinandersetzung zwischen Mitgliedern eines Klausenvereins und einem 40-jährigen Deutschen. Der Mann stellte die Gruppe zur Rede, da seine Nichte am Vortag von den Klausen angeblich über das Brauchtum hinaus malträtiert worden war. Im weiteren Verlauf schlugen und traten sich die Beteiligten gegenseitig. Dabei erlitten zwei Klausen sowie der 40-Jährige leichte Verletzungen. Die Polizei ermittelt nun wegen Körperverletzung gegen die Beteiligten. (PI Bad Wörishofen)"
+    ],
+    "case_key": "e5da54c469257500",
+    "case_ordinal": 23,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "e5da54c46925750037500e4431ceb98c263a7e00deb9d139ab5b0f33e8aeb706",
+    "guid": "urn:polizei-bayern:112599:e5da54c469257500",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112599/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796641200,
+    "source_id": "112599",
+    "source_title": "PP SWS | Pressemeldungen vom 07.12.2026",
+    "title": "Körperliche Auseinandersetzung beim Klausentreiben"
+  },
+  {
+    "body": [
+      "Fahren unter Drogeneinfluss",
+      "KRUMBACH. Am Montagmorgen gegen 01:00 Uhr kontrollierten Polizisten im Stadtgebiet Krumbach einen 44-jährigen slowakischen Pkw-Fahrer. Der Mann wies drogentypische Auffälligkeiten auf. Ein Drogentest bestätigte den Verdacht, dass der Fahrer vor Fahrtantritt Betäubungsmittel konsumiert hatte. Die Polizisten ordneten daraufhin eine Blutentnahme an. Den Fahrer erwarten nun ein Bußgeld im mittleren dreistelligen Bereich, Punkte im Fahrerlaubnisregister und ein Fahrverbot. (PI Krumbach)"
+    ],
+    "case_key": "7f8811651cb04104",
+    "case_ordinal": 29,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "7f8811651cb04104ffe1226dd5c45e659767a24d8021be8f34fb4eb03914cffc",
+    "guid": "urn:polizei-bayern:112599:7f8811651cb04104",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112599/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796641200,
+    "source_id": "112599",
+    "source_title": "PP SWS | Pressemeldungen vom 07.12.2026",
+    "title": "Fahren unter Drogeneinfluss"
+  },
+  {
+    "body": [
+      "Kokain sichergestellt und Verstoß gegen räumliche Beschränkung",
+      "GÜNZBURG. Am Freitagabend gegen 20:00 Uhr kontrollierten Beamte der Grenzpolizei Pfronten im Rahmen einer Schienenfahndung die Passagiere eines Fernreisezuges. Bei einem 29-jährigen Mann fanden die Polizisten eine Kleinmenge Kokain und stellten diese sicher. Ihn erwartet eine Anzeige nach dem Betäubungsmittelgesetz. Zudem stellten die Beamten fest, dass sich ein 29-jähriger Afghane außerhalb seines ihm zugewiesenen Bereichs aufhielt. Der Mann befindet sich im Asylverfahren und war zudem polizeilich ausgeschrieben. Ihn erwartet eine Anzeige nach dem Asylverfahrensgesetz. (GPI Pfronten)"
+    ],
+    "case_key": "1e99e81d3b7a2201",
+    "case_ordinal": 30,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "1e99e81d3b7a22018fc65d0181849f2f777451d6eddac325c2cff124467cd7de",
+    "guid": "urn:polizei-bayern:112599:1e99e81d3b7a2201",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112599/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796641200,
+    "source_id": "112599",
+    "source_title": "PP SWS | Pressemeldungen vom 07.12.2026",
+    "title": "Kokain sichergestellt und Verstoß gegen räumliche Beschränkung"
+  },
+  {
+    "body": [
+      "Fahren unter Drogeneinfluss",
+      "NEU-ULM. Am Sonntagabend kontrollierten Polizisten in der Neu-Ulmer Memminger Straße einen 36-jährigen Fahrer. Der Mann wies deutliche drogentypische Auffälligkeiten auf. Ein Drogentest vor Ort verlief positiv auf THC und Kokain. Die Polizisten untersagten die Weiterfahrt und veranlassten eine Blutentnahme. Den 36-Jährigen erwarten eine Geldbuße im mittleren dreistelligen Bereich, Punkte im Fahreignungsregister sowie ein Fahrverbot. (PI Neu-Ulm)"
+    ],
+    "case_key": "aeeb36b480273225",
+    "case_ordinal": 33,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "aeeb36b4802732259fce3f6b8e167c5f7d273f8396e2dd983e896ed558b07b3e",
+    "guid": "urn:polizei-bayern:112599:aeeb36b480273225",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112599/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1796641200,
+    "source_id": "112599",
+    "source_title": "PP SWS | Pressemeldungen vom 07.12.2026",
+    "title": "Fahren unter Drogeneinfluss"
+  },
+  {
+    "body": [
       "1899. Größerer Polizeieinsatz – Bogenhausen",
       "Am Samstag, 05.12.2026, gegen 18:40 Uhr, befanden sich ein 27-Jähriger und ein 32-Jähriger (beide mit polnischer Staatsangehörigkeit und ohne festen Wohnsitz in Deutschland) in einem Hotel in Bogenhausen.",
       "Im Laufe des Abends kam es zwischen dem 27-Jährigen und dem 32-Jährigen zu einer körperlichen Auseinandersetzung. Während dieser körperlichen Auseinandersetzung drohte der 27-Jährige dem 32-Jährigen mit einem Messer. Die beiden Beteiligten wurden durch die gegenseitigen Tätlichkeiten jeweils leicht verletzt. Beide Personen begaben sich anschließend zurück in ihr jeweiliges Zimmer.",
@@ -10670,195 +10850,5 @@
     "source_id": "109954",
     "source_title": "PP SWS | Pressemeldungen vom 15.10.2026",
     "title": "Drogenverdacht bei Verkehrskontrolle"
-  },
-  {
-    "body": [
-      "Aggressiver Mann randaliert in Arztpraxis und Lebensmittelgeschäft | Beamte angegriffen",
-      "NEU-ULM. Am Mittwochmittag sorgte ein 23-jähriger Afghane durch sein aggressives Verhalten für mehrere Polizeieinsätze. In einer Arztpraxis reagierte der Mann auf die medizinische Behandlung aggressiv. Er bedrohte Mitarbeiter sowie Patienten, ging körperlich auf einen Patienten los und schlug beim Verlassen der Praxis eine Glasscheibe ein. Anschließend betrat der Mann ein Lebensmittelgeschäft, beschädigte dort Waren und wurde von Angestellten bis zum Eintreffen der Polizei festgehalten. Bei der Festnahme leistete der Mann erheblichen Widerstand und ging gegen die eingesetzten Beamten vor. Auch im Verwahrraum der Dienststelle griff er erneut gegen die Beamten an. Dabei wurden mehrere Polizeibeamte leicht verletzt, sie blieben jedoch dienstfähig. Der 23-Jährige wurde aufgrund eines psychischen Ausnahmezustandes in eine Fachklinik eingewiesen. (PI Neu-Ulm)"
-    ],
-    "case_key": "cfe4a6ac2ab3cd78",
-    "case_ordinal": 39,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "cfe4a6ac2ab3cd78d20f929b931a3789c0c97a28acaddb3a8efbec4c0418249d",
-    "guid": "urn:polizei-bayern:109954:cfe4a6ac2ab3cd78",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109954/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1792069200,
-    "source_id": "109954",
-    "source_title": "PP SWS | Pressemeldungen vom 15.10.2026",
-    "title": "Aggressiver Mann randaliert in Arztpraxis und Lebensmittelgeschäft | Beamte angegriffen"
-  },
-  {
-    "body": [
-      "Innenstadt– Die Verkehrspolizei Augsburg lädt Bürgerinnen und Bürger anlässlich des Präventionstags „Alkohol und Drogen im Straßenverkehr“ zu einer Veranstaltung in die City-Galerie ein. Der Bund gegen Alkohol und Drogen im Straßenverkehr e. V. ist u. a. mit einem PKW-Fahrsimulator sowie einem E-Scooter Fahrsimulator vertreten. Der Drogenkontrolltrupp der Verkehrspolizei Augsburg klärt auf und steht Bürgerinnen und Bürgern Rede und Antwort.",
-      "Wann: Am Samstag, 31.10.2026, von 11.00 Uhr bis 16.00 Uhr",
-      "Wo: City Galerie in Augsburg, Willy-Brandt-Platz 1",
-      "Medienvertreterinnen und Medienvertreter sind recht herzlich eingeladen die Aktion zu begleiten. Um eine vorherige Anmeldung bei der Pressestelle des PP Schwaben Nord wird gebeten."
-    ],
-    "case_key": "28018511b1060191",
-    "case_ordinal": 1,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "61a112f2e4adcee7a1eded4f775da0c6b8924512bc536b4d76fa305fe62b1a96",
-    "guid": "urn:polizei-bayern:109977:28018511b1060191",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109977/index.html",
-    "organization": "Polizeipräsidium Schwaben Nord",
-    "published_ts": 1792065120,
-    "source_id": "109977",
-    "source_title": "Medieninfo Nordschwaben - 15.10.2026",
-    "title": "Innenstadt– Die Verkehrspolizei Augsburg lädt Bürgerinnen und Bürger anlässlich des Präventionstags „Alkohol und Drogen im Straßenverkehr“ zu einer Veranstaltung in die City-Galerie ein."
-  },
-  {
-    "body": [
-      "1632. Öffentlichkeitsfahndung wegen versuchter räuberischer Erpressung und gefährliche Körperverletzung – Altstadt\n\n- siehe Medieninformation vom 22.06.2026, Nr. 919",
-      "Wie bereits berichtet, wurde am Sonntag, 21.06.2026, gegen 04:00 Uhr, ein damals 20-Jähriger mit irakischer Staatsangehörigkeit und mit Wohnsitz in München in der Altstadt von zwei Männern angesprochen und zur Herausgabe von Bargeld aufgefordert.",
-      "Als der 20-Jährige der Forderung nicht nachkam, wurde er von einem der beiden Täter mit einem Messer angegriffen. Der zweite Täter schlug ihm während der Auseinandersetzung mehrfach mit der Faust ins Gesicht. Der 20-Jährige wurde dabei leicht verletzt. Anschließend flüchteten beide Täter ohne Beute.",
-      "Im Rahmen der weiteren Ermittlungen konnten umfangreiche Videoaufzeichnungen gesichert werden. Anhand dieser Aufnahmen wurde einer der beiden Täter identifiziert. Bei ihm handelt es sich um einen 22-Jährigen mit syrischer Staatsangehörigkeit und mit Wohnsitz in Kaufbeuren. Er wurde zwischenzeitlich festgenommen und es wurde Untersuchungshaftbefahl gegen ihn erlassen.",
-      "Der zweite Täter konnte bislang nicht identifiziert werden.",
-      "Die weiteren Ermittlungen führt weiterhin das Kommissariat 21.",
-      "Der zweite Täter wurde wie folgt beschrieben:",
-      "Männlich, etwa 22 bis 28 Jahre alt, ca. 180 cm groß, schlanke Statur, dunkler Vollbart; bekleidet mit schwarzer Kappe, weißem Unterhemd und schwarzer Jogginghose mit weißen Streifen.",
-      "Lichtbilder des zweiten Täters können unter folgender Öffentlichkeitsfahndung eingesehen werden:\n\nhttps://www.polizei.bayern.de/fahndung/personen/unbekannte-straftaeter/109932/index.html",
-      "Zeugenaufruf:",
-      "Wer kennt die abgebildete Person oder kann Angaben zu deren Identität oder Aufenthaltsort machen?\n\nPersonen, die sachdienliche Hinweise geben können, werden gebeten, sich mit dem Polizeipräsidium München, Kommissariat 21, Tel. 089/2910-0, oder jeder anderen Polizeidienststelle in Verbindung zu setzen."
-    ],
-    "case_key": "1632",
-    "case_ordinal": 4,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "19cddf5812761bd427c8152bca1a847afdda4f0dc2f6fb8920ef1b6c26e6d899",
-    "guid": "urn:polizei-bayern:109953:1632",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109953/index.html",
-    "organization": "Polizeipräsidium München",
-    "published_ts": 1792057260,
-    "source_id": "109953",
-    "source_title": "Medieninformation der Polizei München vom 15.10.2026",
-    "title": "1632. Öffentlichkeitsfahndung wegen versuchter räuberischer Erpressung und gefährliche Körperverletzung – Altstadt  - siehe Medieninformation vom 22.06.2026, Nr. 919"
-  },
-  {
-    "body": [
-      "1633. Raubdelikt – Pasing",
-      "Am Donnerstag, 15.10.2026, gegen 12:00 Uhr, wurde der Polizeinotruf 110 über ein Raubdelikt in Pasing informiert. Nach dem momentanen Kenntnisstand betrat mindestens ein bislang unbekannter Täter ein Geschäft (Edelmetall An- und Verkauf) und raubte dort Edelmetalle, Schmuck und Bargeld im Gesamtwert eines niedrigen sechsstelligen Betrages.",
-      "Ein Mitarbeiter des Geschäfts wurde vom Täter mit Schlägen leicht verletzt und gefesselt. Er wurde vor Ort vom Rettungsdienst ambulant behandelt.",
-      "Nach der Tat entfernte sich der Täter unerkannt vom Tatort. Von der Polizei wurden umgehend mehrere Streifen zur Einsatzörtlichkeit geschickt und intensive Fahndungsmaßnahmen aufgenommen. Daran waren über 15 Streifen, ein Polizeihubschrauber und auch Polizeihunde beteiligt. Die Fahndungsmaßnahmen erbrachten bislang keine Hinweise auf den Täter.",
-      "Das Kommissariat 21 hat vor Ort die Ermittlungen zum Raubdelikt aufgenommen.",
-      "Der Täter wurde wie folgt beschrieben:",
-      "Männlich, sprach Englisch mit osteuropäischem Akzent; schwarzer Pullover mit Kapuze",
-      "Zeugenaufruf:",
-      "Wer hat im angegebenen Zeitraum im Bereich der Bodenseestraße und Pasinger Marienplatz (Pasing) Wahrnehmungen gemacht, die im Zusammenhang mit diesem Vorfall stehen könnten?Personen, die sachdienliche Hinweise geben können, werden gebeten, sich mit dem Polizeipräsidium München, Kommissariat 21, Tel. 089 2910-0, oder jeder anderen Polizeidienststelle in Verbindung zu setzen."
-    ],
-    "case_key": "1633",
-    "case_ordinal": 5,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "5ca28a754c09717f3ad3c4b850a49ecdc087204ff4b7ecee888cda6265e0e78a",
-    "guid": "urn:polizei-bayern:109953:1633",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109953/index.html",
-    "organization": "Polizeipräsidium München",
-    "published_ts": 1792057260,
-    "source_id": "109953",
-    "source_title": "Medieninformation der Polizei München vom 15.10.2026",
-    "title": "1633. Raubdelikt – Pasing"
-  },
-  {
-    "body": [
-      "Verkehrskontrollen im Main-Spessart: Zwei Fahrer unter Cannabiseinfluss gestoppt",
-      "LKR. MAIN-SPESSART.Auch am Mittwoch haben die Polizeidienststellen Lohr und Karlstadt zahlreiche Verkehrskontrollen durchgeführt. Dabei mussten die Beamten zwei berauschte Verkehrsteilnehmer feststellen."
-    ],
-    "case_key": "acdc1ed29c1bd80e",
-    "case_ordinal": 18,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "acdc1ed29c1bd80ef91aeff6de7bf525860be16fc192b4757d0a6dd27705b098",
-    "guid": "urn:polizei-bayern:109951:acdc1ed29c1bd80e",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109951/index.html",
-    "organization": "Polizeipräsidium Unterfranken",
-    "published_ts": 1792054380,
-    "source_id": "109951",
-    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 15.10.2026",
-    "title": "Verkehrskontrollen im Main-Spessart: Zwei Fahrer unter Cannabiseinfluss gestoppt"
-  },
-  {
-    "body": [
-      "Lohr. a. Main - Berauscht auf E-Scooter unterwegs",
-      "Eine Polizeistreife kontrollierte am Morgen gegen 10:00 Uhr einen 28-jährigen Afghanen, der im Bereich der Neuen Mainbrücke mit seinem E-Scooter unterwegs war. Dabei ergaben sich schnell Anhaltspunkte auf einen erst kürzlich zurückliegenden Konsum von Cannabis ein. Die Beamten beendeten in der Folge die Fahrt des Mannes."
-    ],
-    "case_key": "4069512abeeb9e79",
-    "case_ordinal": 19,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "4069512abeeb9e792caa1ba078f53fde7165869124d83b72420b0e11718cf7c3",
-    "guid": "urn:polizei-bayern:109951:4069512abeeb9e79",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109951/index.html",
-    "organization": "Polizeipräsidium Unterfranken",
-    "published_ts": 1792054380,
-    "source_id": "109951",
-    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 15.10.2026",
-    "title": "Lohr. a. Main - Berauscht auf E-Scooter unterwegs"
-  },
-  {
-    "body": [
-      "Zellingen - Autofahrer mutmaßlich unter THC-Einfluss",
-      "Am Abend stellten Polizeibeamte gegen 21:10 Uhr bei der Verkehrskontrolle eines 54-jährigen Deutschen, der mit seinem Pkw auf der Staatsstraße 2300 unterwegs war, ebenfalls Hinweise auf Cannabiskonsum fest. Auch hier unterbanden die Beamten die Weiterfahrt.",
-      "In beiden Fällen mussten sich die Männer einer Blutentnahme unterziehen, deren Ergebnis Klarheit schaffen soll. Gegen beide Personen wurden entsprechende Verfahren eingeleitet."
-    ],
-    "case_key": "02b2895f73d46e33",
-    "case_ordinal": 20,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "4cdbaa695ca2dd9a6e41818c8cabfb550af09a82a5dd6936fa07591aaa3c14b5",
-    "guid": "urn:polizei-bayern:109951:02b2895f73d46e33",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109951/index.html",
-    "organization": "Polizeipräsidium Unterfranken",
-    "published_ts": 1792054380,
-    "source_id": "109951",
-    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 15.10.2026",
-    "title": "Zellingen - Autofahrer mutmaßlich unter THC-Einfluss"
-  },
-  {
-    "body": [
-      "Ladendiebstahl und Körperverletzung in Verbrauchermarkt",
-      "BAD WÖRISHOFEN. Am Dienstag, 13.10.2026, am Abend, entwendete ein 38-jähriger ukrainischer Staatsangehöriger Lebensmittel in einem Verbrauchermarkt in der Hochstraße. Der Mann passierte den Kassenbereich, ohne die Ware zu bezahlen. Eine Mitarbeiterin des Marktes hielt ihn am Ausgang auf und verständigte die Polizei. Bei dem anschließenden Gerangel wurde die Mitarbeiterin leicht verletzt. Die Polizei ermittelt nun wegen räuberischen Diebstahls und Körperverletzung gegen den 38-Jährigen. (PI Bad Wörishofen)"
-    ],
-    "case_key": "1e85d85af8963b05",
-    "case_ordinal": 29,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "1e85d85af8963b053b42a3a6bf05197839b0ce6cef09d18be4463588c7d9d88e",
-    "guid": "urn:polizei-bayern:109904:1e85d85af8963b05",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109904/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791985500,
-    "source_id": "109904",
-    "source_title": "PP SWS | Pressemeldungen vom 14.10.2026",
-    "title": "Ladendiebstahl und Körperverletzung in Verbrauchermarkt"
-  },
-  {
-    "body": [
-      "Betäubungsmittel bei Einreise aufgefunden",
-      "MEMMINGERBERG. Am Montag stellten Beamte der Grenzpolizei Memmingen bei einer Einreisekontrolle eines Fluges aus Georgien verschreibungspflichtige Medikamente sicher. Bei einem 29-jährigen georgischen Staatsangehörigen wurden im Gepäck Medikamente gefunden, die unter das Betäubungsmittelgesetz fallen. Da der Mann kein entsprechendes Rezept vorweisen konnte, übernahm der Zoll die Bearbeitung des Vorgangs. (GPI Memmingen-Flughafen)"
-    ],
-    "case_key": "40c91ec40cfe5875",
-    "case_ordinal": 30,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "40c91ec40cfe5875820f966ea49170edabbc178d74a52ee579b401f1ee58212f",
-    "guid": "urn:polizei-bayern:109904:40c91ec40cfe5875",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/109904/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1791985500,
-    "source_id": "109904",
-    "source_title": "PP SWS | Pressemeldungen vom 14.10.2026",
-    "title": "Betäubungsmittel bei Einreise aufgefunden"
   }
 ]
