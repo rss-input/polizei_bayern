@@ -6,10 +6,42 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 12:44:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:42:07 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 14:44:00 +0000</pubDate>
+    <item>
+      <title>Versuchtes Tötungsdelikt in Immenstadt | Tatverdächtige in Untersuchungshaft</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112715/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112715:38a513c556fad97c</guid>
+      <pubDate>Wed, 09 Dec 2026 14:44:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 09.12.2026, PP Schwaben Süd/West / Tatdatum 09.12.26 / Tatort: Immenstadt, Hornstraße / Delikt: Gewaltdelikt / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (23 Jahre, deutsch) / Ergebnis: festgenommen; in Justizvollzugsanstalt untergebracht; eine 24-jährige Person vorübergehend im Krankenhaus behandelt / Besonderheiten: Versuchtes Tötungsdelikt in Immenstadt / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112715/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112715/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Niederbayern: Bei Pkw-Kontrolle Rauschgift aufgefunden</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112707/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112707:4f6678518c911768</guid>
+      <pubDate>Wed, 09 Dec 2026 13:32:00 +0000</pubDate>
+      <category>Drogendelikt</category>
+      <description>&lt;p&gt;PM 09.12.2026, PP Niederbayern / Tatdatum 09.12.26 / Tatort: FELDKIRCHEN. Heute Nacht (09.12.2026) wurde im Zuge einer Verkehrskontrolle Rauschgift sichergestellt, Staatsstraße / Delikt: illegaler Handel mit Betäubungsmitteln / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (23 Jahre, rumänisch) / Ergebnis: nach Abschluss der polizeilichen Maßnahmen entlassen; Blutentnahme angeordnet / Besonderheiten: FELDKIRCHEN. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112707/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112707/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tatverdächtige wegen Drogenfund in Untersuchungshaft</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112703/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112703:64336c2da30e1aad</guid>
+      <pubDate>Wed, 09 Dec 2026 13:03:00 +0000</pubDate>
+      <category>Drogendelikt</category>
+      <description>&lt;p&gt;PM 09.12.2026, PP Oberfranken / Tatdatum 07.12.26 / Tatort: Bayreuth / Delikt: Drogendelikt / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (43 Jahre, deutsch) / Ergebnis: festgenommen; Untersuchungshaftbefehl erlassen / Besonderheiten: Bei einer Wohnungsdurchsuchung am Montagnachmittag stellten Polizeibeamte über 170 Gramm Crystal sicher. Kriminalbeamte stellten das Betäubungsmittel sowie ein erlaubnisfreies Messer sicher und nahmen die Tatverdächtige fest. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112703/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112703/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>1913. Raubdelikt – Moosach</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112693/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112693:1913</guid>
+      <pubDate>Wed, 09 Dec 2026 11:52:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 09.12.2026, PP München / Tatdatum 08.12.26 / Tatort: Nach den bisherigen Ermittlungen wurde der 21-Jährige dort unvermittelt von hinten gestoßen, Triebstraße / Delikt: Raub / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (21 Jahre, kosovarisch) / Ergebnis: nicht mitgeteilt / Besonderheiten: Nach den bisherigen Ermittlungen wurde der 21-Jährige dort unvermittelt von hinten gestoßen. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112693/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112693/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fußgängerin angefahren | Polizei ermittelt</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112684/index.html</link>
@@ -3990,38 +4022,6 @@
       <pubDate>Sun, 18 Oct 2026 08:41:00 +0000</pubDate>
       <category>Drogendelikt</category>
       <description>&lt;p&gt;PM 18.10.2026, PP Schwaben Süd/West / Tatdatum 17.10.26 / Tatort: Ichenhausen / Delikt: Fahren unter Betäubungsmitteleinfluss / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (23 Jahre, serbisch) / Ergebnis: Blutentnahme angeordnet / Besonderheiten: Bei der Verkehrskontrolle ergaben sich bei dem Verkehrsteilnehmer Hinweise auf den Konsum von Betäubungsmitteln. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110075/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110075/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Verkehrsdelikte | Fahrzeugführer unter dem Einfluss Betäubungsmitteln</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110075/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110075:7e8219a07f1cac78</guid>
-      <pubDate>Sun, 18 Oct 2026 08:41:00 +0000</pubDate>
-      <category>Drogendelikt</category>
-      <description>&lt;p&gt;PM 18.10.2026, PP Schwaben Süd/West / Tatdatum 17.10.26 / Tatort: Neu-Ulm, Dornierstraße / Delikt: Fahren unter Betäubungsmitteleinfluss / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (28 Jahre, pakistanisch) / Ergebnis: Blutentnahme angeordnet; Weiterfahrt untersagt / Besonderheiten: Am Samstagabend kontrollierten Beamte der Polizeiinspektion Neu-Ulm einen Pkw-Fahrer im Bereich der Dornierstraße in Neu-Ulm. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110075/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110075/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Körperverletzung zum Nachteil des Sicherheitsdienstes</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110050:4843bb6a60644130</guid>
-      <pubDate>Sat, 17 Oct 2026 07:08:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 17.10.2026, PP Schwaben Süd/West / Tatdatum 16.10.26 / Tatort: Kempten / Delikt: Körperverletzung / Opfer: 1 (43 Jahre); Staatsangehörigkeit nicht mitgeteilt / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: nicht mitgeteilt / Besonderheiten: Am Freitagnachmittag kam es in einer Obdachlosenunterkunft im Stadtgebiet zu körperlichen Angriffen zum Nachteil des Sicherheitsdienstes. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Körperverletzung zwischen zwei Mitbewohnern</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110050:c47cba46cfc39bd0</guid>
-      <pubDate>Sat, 17 Oct 2026 07:08:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 17.10.2026, PP Schwaben Süd/West / Tatdatum 16.10.26 / Tatort: KÖTZ. Freitagabend kam es in einer Arbeiterunterkunft in Kötz zu einem Streit zwischen zwei Mitbewohnern / Delikt: Körperverletzung / Opfer: 1 (28 Jahre, ukrainisch) / Tatverdächtige: 1 (28 Jahre, ukrainisch) / Ergebnis: nicht mitgeteilt / Besonderheiten: Im Verlauf des Streits schlug der 28-jährige Ukrainer seinem Mitbewohner mit dem Ellenbogen ins Gesicht. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Drogenfahrt mit E-Scooter</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110050:59d7d0d5e0a15b75</guid>
-      <pubDate>Sat, 17 Oct 2026 07:08:00 +0000</pubDate>
-      <category>Drogendelikt</category>
-      <description>&lt;p&gt;PM 17.10.2026, PP Schwaben Süd/West / Tatdatum 16.10.26 / Tatort: Günzburg / Delikt: Fahren unter Betäubungsmitteleinfluss / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (39 Jahre, türkisch) / Ergebnis: Blutentnahme angeordnet / Besonderheiten: Bei der Verkehrskontrolle ergaben sich bei dem Verkehrsteilnehmer Hinweise auf den Konsum von Betäubungsmitteln. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110050/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
