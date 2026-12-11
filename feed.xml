@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 18:56:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:42:29 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 10 Dec 2026 14:44:00 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 07:56:00 +0000</pubDate>
+    <item>
+      <title>Niederbayern: Erneut größere Summe Bargeld sichergestellt</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112785/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112785:8c7150c26f4bf539</guid>
+      <pubDate>Fri, 11 Dec 2026 07:56:00 +0000</pubDate>
+      <category>Organisierte Kriminalität</category>
+      <description>&lt;p&gt;PM 11.12.2026, PP Niederbayern / Tatdatum 10.12.26 / Tatort: Neuhaus Am Inn, Lkr. Passau / Delikt: Organisierte Kriminalität / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (30 Jahre, bosnisch) / Ergebnis: nach Abschluss der polizeilichen Maßnahmen entlassen / Besonderheiten: Bei einer Fahrzeugkontrolle stellten Beamte der Grenzpolizeiinspektion Passau am Donnerstag (10.12.2026) erneut eine größere Menge Bargeld sicher. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112785/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112785/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Niederbayern: Kontrolle führt zur Sicherstellung von Rauschgift und Bargeld</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112769/index.html</link>
@@ -4013,14 +4021,6 @@
       <pubDate>Mon, 19 Oct 2026 09:41:00 +0000</pubDate>
       <category>Gewaltdelikt</category>
       <description>&lt;p&gt;PM 19.10.2026, PP München / Tatdatum 18.10.26 / Tatort: Bergetstraße / Delikt: Körperverletzung / Opfer: 1 (Polizeikraft; Staatsangehörigkeit nicht mitgeteilt) / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: nach Abschluss der polizeilichen Maßnahmen entlassen / Besonderheiten: Am Sonntag, 18.10.2026, gegen 15:30 Uhr, verständigten Anwohner im Bereich der Bergetstraße den Polizeinotruf 110 und teilten eine Ruhestörung im Zuge einer Feier mit, die im Außenbereich der dortigen Wohnanwesen stattfinden soll. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110114/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110114/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Geschädigter einer Körperverletzung ging auf Beamte los und leistete Widerstand</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110085/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110085:fc8a696506414a3d</guid>
-      <pubDate>Sun, 18 Oct 2026 10:28:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 18.10.2026, PP Mittelfranken / Tatdatum 16.10.26 / Tatort: Nürnberg, Kaiserstraße / Delikt: tätlicher Angriff auf Vollstreckungsbeamte / Opfer: 1 (Polizeikraft, 23 Jahre); Staatsangehörigkeit nicht mitgeteilt / Tatverdächtige: 1 (23 Jahre); Staatsangehörigkeit nicht mitgeteilt / Ergebnis: eine 23-jährige Person vorübergehend im Krankenhaus behandelt; Blutentnahme angeordnet / Besonderheiten: Im Rahmen dessen kam es zu einem Handgemenge in dem ein bislang Unbekannter ein Pfefferspray gegen zwei seiner Kontrahenten (23/türkisch, 20/deutsch) einsetzte. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110085/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110085/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
