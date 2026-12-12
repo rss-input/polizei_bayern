@@ -1,6 +1,25 @@
 [
   {
     "body": [
+      "Fahrt unter Drogeneinfluss und trotz Fahrverbot",
+      "WALTENHOFEN. Im Rahmen einer allgemeinen Verkehrskontrolle stellten Beamte der PI Kempten am Freitagabend eine 30-jährige Fahrzeugführerin fest, gegen die ein aktuelles Fahrverbot vorlag. Im Rahmen der Kontrolle zeigte sie zudem drogentypische Ausfallerscheinungen. Ein durchgeführter Drogenvortest verlief positiv auf Kokain. Der deutschen Staatsangehörigen wurde die Weiterfahrt untersagt und sie wurde zur Durchführung einer beweissicheren Blutentnahme zur Dienststelle verbracht. (PI Kempten)"
+    ],
+    "case_key": "b757a70ad5b01a9e",
+    "case_ordinal": 5,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "b757a70ad5b01a9ea1d2c4a468d17c7e75d0cf071af754a783d7b40e6b0c58ef",
+    "guid": "urn:polizei-bayern:112823:b757a70ad5b01a9e",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112823/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1797070320,
+    "source_id": "112823",
+    "source_title": "PP SWS | Pressemeldungen vom 12.12.2026",
+    "title": "Fahrt unter Drogeneinfluss und trotz Fahrverbot"
+  },
+  {
+    "body": [
       "Innenstadt – Am Freitag (11.12.2026), gegen 01.15 Uhr kontrollierten Polizeibeamte einen 46-jährigen Pkw-Fahrer auf der Berliner Allee.",
       "Im Rahmen der Kontrolle stellten die Beamten bei dem 46-Jährigen drogentypische Auffälligkeiten fest. Des Weiteren fanden die Beamten Betäubungsmittel in der Hosentasche des 46-Jährigen auf und stellten diese sicher. Die Beamten unterbanden daraufhin die Weiterfahrt des 46-Jährigen, stellten die Fahrzeugschlüssel sicher und veranlassten eine Blutentnahme.",
       "Die Polizei ermittelt nun wegen des Besitzes von Betäubungsmitteln sowie des Verdachts der Teilnahme am Straßenverkehr unter Betäubungsmitteleinfluss.",
@@ -10842,26 +10861,5 @@
     "source_id": "110127",
     "source_title": "Niederbayern: Durchsuchungen und Festnahmen nach Verdacht auf Rauschgiftdelikten",
     "title": "Niederbayern: Durchsuchungen und Festnahmen nach Verdacht auf Rauschgiftdelikten"
-  },
-  {
-    "body": [
-      "Wohnungseinbruch führt zu Fund von Cannabisplantage - Polizei ermittelt in mehreren Fällen",
-      "OCHSENFURT, LKR. WÜRZBURG. Am Samstagabend ging bei der Polizei die Mitteilung eines 23-Jährigen ein, dass sich soeben eine Person gewaltsam Zutritt zur Wohnung in der Lindhardstraße verschaffe. Beim Eintreffen der Einsatzkräfte wurde der Tatverdächtige, sowie ein weiterer Tatverdächtiger und eine Cannabisplantage vorgefunden. Die Polizei ermittelt nun in mehreren Fällen.",
-      "Am Samstag, gegen 22:45 Uhr, erreichte die Polizei ein Notruf des 23-jährigen Deutschen, welcher in der Lindhardstraße wohnhaft ist, dass in seiner Wohnung soeben eingebrochen werden würde. Vor Ort konnten die Beamten der Polizei Ochsenfurt den 21-jährigen deutsch-brasilianischen Einbrecher auf frischer Tat festnehmen. Zudem stellten die Beamten in der Wohnung des 23-Jährigen eine Cannabisplantage fest. Im Rahmen der polizeilichen Maßnahmen wurde in den Räumlichkeiten versteckt ein weiterer 20-jähriger polnischer Tatverdächtiger festgenommen.",
-      "Die Kriminalpolizei Würzburg hat die Ermittlungen übernommen. Diese richten sich zum einen gegen den 23-jährigen Wohnungsinhaber wegen des Verdachts eines Verstoßes gegen das Konsumcannabisgesetz. Zum anderen wird gegen die beiden 21 und 20 Jahre alten Männer wegen des Verdachts des Wohnungseinbruchdiebstahls ermittelt."
-    ],
-    "case_key": "4f6f67c9f0653fa6",
-    "case_ordinal": 1,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "a6727aec0ad70677236335c94f3b0f954e76b2c03de7192f2868cc909d7c6552",
-    "guid": "urn:polizei-bayern:110124:4f6f67c9f0653fa6",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110124/index.html",
-    "organization": "Polizeipräsidium Unterfranken",
-    "published_ts": 1792408740,
-    "source_id": "110124",
-    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 19.10.2026",
-    "title": "Wohnungseinbruch führt zu Fund von Cannabisplantage - Polizei ermittelt in mehreren Fällen"
   }
 ]

@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 02:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:06:19 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 12:57:00 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:12:00 +0000</pubDate>
+    <item>
+      <title>Fahrt unter Drogeneinfluss und trotz Fahrverbot</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112823/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:112823:b757a70ad5b01a9e</guid>
+      <pubDate>Sat, 12 Dec 2026 10:12:00 +0000</pubDate>
+      <category>Drogendelikt</category>
+      <description>&lt;p&gt;PM 12.12.2026, PP Schwaben Süd/West / Tatdatum 11.12.26 / Tatort: Waltenhofen / Delikt: Fahren unter Betäubungsmitteleinfluss / Opfer: keine individualisierten Geschädigten / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: Blutentnahme angeordnet; Weiterfahrt untersagt / Besonderheiten: Im Rahmen einer allgemeinen Verkehrskontrolle stellten Beamte der PI Kempten am Freitagabend eine 30-jährige Fahrzeugführerin fest, gegen die ein aktuelles Fahrverbot vorlag. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112823/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112823/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Innenstadt – Am Freitag (11.12.2026), gegen 01.15 Uhr kontrollierten Polizeibeamte einen 46-jährigen Pkw-Fahrer auf der Berliner Allee.</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112805/index.html</link>
@@ -4013,14 +4021,6 @@
       <category>Drogendelikt</category>
       <category>Organisierte Kriminalität</category>
       <description>&lt;p&gt;PM 19.10.2026, PP Niederbayern / Tatdatum 15.10.26 / Tatort: nicht näher mitgeteilt / Delikt: Niederbayern: Durchsuchungen und Festnahmen nach Verdacht auf Rauschgiftdelikten / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (26 Jahre, syrisch) / Ergebnis: Bei den Durchsuchungsmaßnahmen wurde neben knapp 1500 unverzollten Zigarettenschachteln Kokain, Marihuana sowie Haschisch sichergestellt. / Besonderheiten: BAD ABBACH, LKR. KELHEIM. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110127/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110127/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Wohnungseinbruch führt zu Fund von Cannabisplantage - Polizei ermittelt in mehreren Fällen</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110124/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110124:4f6f67c9f0653fa6</guid>
-      <pubDate>Mon, 19 Oct 2026 11:19:00 +0000</pubDate>
-      <category>Drogendelikt</category>
-      <description>&lt;p&gt;PM 19.10.2026, PP Unterfranken / Tatdatum 17.10.26 / Tatort: Ochsenfurt, Lkr. Würzburg, Lindhardstraße / Delikt: Drogendelikt / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (23 Jahre, deutsch); 1 (21 Jahre, deutsch) / Ergebnis: festgenommen / Besonderheiten: Im Rahmen der polizeilichen Maßnahmen wurde in den Räumlichkeiten versteckt ein weiterer 20-jähriger polnischer Tatverdächtiger festgenommen. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110124/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110124/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
