@@ -1,6 +1,67 @@
 [
   {
     "body": [
+      "Pkw in Hofeinfahrt beschädigt | Zeugen gesucht",
+      "MEMMINGEN. Unbekannte Täter beschädigten zwischen Dienstagabend und Mittwochtag einen grauen BMW in einer Hofeinfahrt in der Waiblinger Straße. Die Täterschaft verkratzte das Fahrzeug rundherum und stach zudem den rechten hinteren Reifen auf. Der Sachschaden liegt im niedrigen vierstelligen Bereich.\nZeugen, die verdächtige Wahrnehmungen gemacht haben oder Hinweise zum Sachverhalt geben können, melden sich bitte bei der Polizeiinspektion Memmingen unter der Telefonnummer 08331 100-0. (PI Memmingen)"
+    ],
+    "case_key": "7734a4635003ab78",
+    "case_ordinal": 19,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "7734a4635003ab7855d1c7ae67aa9bcc76beacdd58e9f276504f127b0b159429",
+    "guid": "urn:polizei-bayern:113008:7734a4635003ab78",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113008/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1797505500,
+    "source_id": "113008",
+    "source_title": "PP SWS | Pressemeldungen vom 17.12.2026",
+    "title": "Pkw in Hofeinfahrt beschädigt | Zeugen gesucht"
+  },
+  {
+    "body": [
+      "Fahrt unter Drogeneinfluss",
+      "LEIPHEIM. Am Mittwoch kontrollierten Beamte der Grenzpolizei Lindau auf der A8 in Fahrtrichtung München zwei junge Männer in einem Pkw. Im Fahrzeug war Marihuana-Geruch wahrnehmbar. Der 24-jährige deutsche Fahrer gab an, regelmäßig Cannabis auf ärztliche Anordnung zu konsumieren. Da er jedoch kein Rezept vorweisen konnte und widersprüchliche Angaben machte, wurde ein Drogentest durchgeführt. Dieser verlief positiv auf THC. Zudem zeigte der Mann drogentypische Auffälligkeiten. Die Polizei ordnete eine Blutentnahme an und unterband die Weiterfahrt. Da auch der Beifahrer Cannabis konsumiert hatte, mussten beide die Reise ohne Pkw fortsetzen. Den Fahrer erwartet ein Bußgeldverfahren mit einem Bußgeld im mittleren dreistelligen Bereich, Punkte im Fahreignungsregister und ein Fahrverbot. (GPI Lindau)"
+    ],
+    "case_key": "5b1e1622ee5bc527",
+    "case_ordinal": 35,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "5b1e1622ee5bc527aa10221003948082f24de2713f004480af9635e614f6db5f",
+    "guid": "urn:polizei-bayern:113008:5b1e1622ee5bc527",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113008/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1797505500,
+    "source_id": "113008",
+    "source_title": "PP SWS | Pressemeldungen vom 17.12.2026",
+    "title": "Fahrt unter Drogeneinfluss"
+  },
+  {
+    "body": [
+      "Gemeinsame Presseerklärung der Staatsanwaltschaft Hof und des Polizeipräsidiums Oberfranken",
+      "HOF. Ein 61-Jähriger verletzte am gestrigen Mittwoch einen 44-jährigen Bekannten mit einem Säbel. Der Tatverdächtige befindet sich inzwischen in Untersuchungshaft.",
+      "Gegen 10 Uhr meldeten mehrere Anrufer über den Notruf, dass sich ein verletzter Mann in das Gebäude der Justizbehörden in Hof geflüchtet habe. Nach bisherigen Erkenntnissen war es unmittelbar zuvor in der nahegelegenen Wohnung des Tatverdächtigen zu einer Auseinandersetzung mit seinem 44-jährigen Bekannten gekommen. Dabei soll der 61-Jährige mit einem Säbel einen einzelnen Hieb in Richtung des Halses seines Bekannten ausgeführt haben. Dieser konnte den Angriff mit seiner Hand abwehren und anschließend in das Gebäude der Justizbehörden flüchten, wo er erstversorgt wurde. Der Geschädigte erlitt durch die Abwehrbewegung eine stark blutende und tiefe Schnittverletzung an der Hand. Ein Rettungswagen brachte ihn in ein Krankenhaus, wo er operiert wurde.",
+      "Der Tatverdächtige konnte an seiner Wohnanschrift widerstandslos festgenommen werden. Den Säbel stellten die Beamten als Beweismittel sicher. Warum es zu der Auseinandersetzung kam, ist Gegenstand der laufenden Ermittlungen.",
+      "Auf Antrag der Staatsanwaltschaft Hof wurde der 61-Jährige am Donnerstag einem Ermittlungsrichter vorgeführt. Dieser erließ Untersuchungshaftbefehl wegen versuchten Totschlags und gefährlicher Körperverletzung. Der Tatverdächtige sitzt nunmehr in einer Justizvollzugsanstalt ein.",
+      "Die weiteren Ermittlungen führt die Kriminalpolizei Hof in enger Abstimmung mit der Staatsanwaltschaft Hof."
+    ],
+    "case_key": "c73bf783a15abede",
+    "case_ordinal": 0,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "043bc362c1047a76a7a4f60629359dae352d5f0d5bc6f7f53ef972337e949543",
+    "guid": "urn:polizei-bayern:113006:c73bf783a15abede",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113006/index.html",
+    "organization": "Polizeipräsidium Oberfranken",
+    "published_ts": 1797503220,
+    "source_id": "113006",
+    "source_title": "Untersuchungshaft nach versuchtem Tötungsdelikt",
+    "title": "Untersuchungshaft nach versuchtem Tötungsdelikt"
+  },
+  {
+    "body": [
       "Körperliche Auseinandersetzung unter Arbeitskollegen",
       "KEMPTEN. Am Montag kam es in einem Betrieb in der Bleicherstraße zu einer körperlichen Auseinandersetzung zwischen zwei Arbeitskollegen. Ein 47-jähriger rumänischer Mann gab seinem 59-jährigen Arbeitskollegen einen Kopfstoß. Der Arbeitskollege wurde dabei an der Nase verletzt. Die Polizei ermittelt nun wegen Körperverletzung gegen den 47-Jährigen. (PI Kempten)"
     ],
@@ -10825,62 +10886,5 @@
     "source_id": "110342",
     "source_title": "Durchsuchungsbeschlüsse vollzogen | Zwei Festnahmen",
     "title": "Durchsuchungsbeschlüsse vollzogen | Zwei Festnahmen"
-  },
-  {
-    "body": [
-      "Tätlicher Angriff auf Polizeibeamte",
-      "KEMPTEN. Am Mittwoch gegen 22:00 Uhr wurde eine 32-jährige deutsche Frau in der Reinhartser Straße in polizeilichen Gewahrsam genommen. Die Frau hatte zuvor mit mehreren Personen gestritten und randaliert. Da sie sich nicht beruhigte, mussten die Polizeibeamten die Frau fesseln. Sie leistete massiven Widerstand, spuckte in Richtung der Beamten und trat gegen den Streifenwagen. Zudem beleidigte sie die Polizisten und biss einer Polizistin auf dem Weg in die Gewahrsamszelle in den Unterarm. Es wurde niemand verletzt. Die Polizei ermittelt nun wegen mehrerer Delikte gegen die 32-jährige Frau. (PI Kempten)"
-    ],
-    "case_key": "0a3b928efe4976e4",
-    "case_ordinal": 2,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "0a3b928efe4976e49668fb933370f766979ba9c83183d7f12dc21f4f3de84b84",
-    "guid": "urn:polizei-bayern:110314:0a3b928efe4976e4",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110314/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1792662420,
-    "source_id": "110314",
-    "source_title": "PP SWS | Pressemeldungen vom 22.10.2026",
-    "title": "Tätlicher Angriff auf Polizeibeamte"
-  },
-  {
-    "body": [
-      "Fahrt unter Alkohol- und Drogeneinfluss",
-      "MEMMINGEN. Am Donnerstag gegen 01:30 Uhr kontrollierte die Polizei am Hallhof einen 41-jährigen slowenischen Mann. Die Beamten stellten deutlichen Alkoholgeruch fest. Ein Alkoholtest ergab einen Wert von 0,5 Promille. Zudem verlief ein Drogentest positiv auf Kokain. Die Polizei untersagte dem Mann die Weiterfahrt und ordnete eine Blutentnahme an. Die Polizei leitete ein Ordnungswidrigkeitenverfahren gegen den 41-jährigen Mann ein. Ihm drohen ein Bußgeld sowie ein Fahrverbot. (PI Memmingen)"
-    ],
-    "case_key": "d4ed38db2b0b0c1a",
-    "case_ordinal": 22,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "d4ed38db2b0b0c1ae75d84d48d7a8f6d89e79235df9037e79096fe8bb7d7600f",
-    "guid": "urn:polizei-bayern:110314:d4ed38db2b0b0c1a",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110314/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1792662420,
-    "source_id": "110314",
-    "source_title": "PP SWS | Pressemeldungen vom 22.10.2026",
-    "title": "Fahrt unter Alkohol- und Drogeneinfluss"
-  },
-  {
-    "body": [
-      "E-Scooter-Fahrer unter Drogeneinfluss",
-      "MEMMINGEN. Am Donnerstag gegen 04:00 Uhr kontrollierte die Polizei einen 20-jährigen ukrainischen Mann, der mit einem E-Scooter in der Bahnhofstraße unterwegs war. Ein durchgeführter Drogentest verlief positiv auf THC und Amphetamin. Die Polizei ordnete daraufhin eine Blutentnahme an. Die Polizei leitete ein Ordnungswidrigkeitenverfahren nach dem Straßenverkehrsgesetz gegen den 20-jährigen Mann ein. (PI Memmingen)"
-    ],
-    "case_key": "1e3cef79c8411430",
-    "case_ordinal": 23,
-    "categories": [
-      "Drogendelikt"
-    ],
-    "content_hash": "1e3cef79c841143007348db68165e908f401bdee1a515027cf213450e66bb649",
-    "guid": "urn:polizei-bayern:110314:1e3cef79c8411430",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110314/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1792662420,
-    "source_id": "110314",
-    "source_title": "PP SWS | Pressemeldungen vom 22.10.2026",
-    "title": "E-Scooter-Fahrer unter Drogeneinfluss"
   }
 ]
