@@ -1,6 +1,26 @@
 [
   {
     "body": [
+      "Betrunkene Autofahrerin greift Gruppe mit Reizgas an",
+      "MEMMINGEN. In der Nacht zum Freitag, 25.12.26, kam es gegen 00:50 Uhr auf dem Gelände einer Tankstelle in der Europastraße zu einem Angriff mit Tierabwehrspray. Eine 34-jährige Deutsche parkte ihren Pkw auf dem Tankstellengelände, auf dem sich zu diesem Zeitpunkt eine neunköpfige Gruppe mit deutscher, kosovarischer, irakischer und deutsch-russischer Staatsangehörigkeit aufhielt. Die Frau soll Mitglieder der Gruppe unvermittelt beleidigt und anschließend mit einem Tierabwehrspray angegriffen haben. Daraufhin stieg sie wieder in ihr Fahrzeug und versuchte, in Richtung Autobahn zu flüchten. Nach wenigen Hundert Metern stoppten mehrere Streifebesatzungen der Polizeiinspektion Memmingen den Pkw. Im Zuge der Sachverhaltsaufnahme ergab ein Atemalkoholtest bei der Fahrerin einen Wert von knapp über zwei Promille. Zudem räumte sie den Konsum von Betäubungsmitteln ein. Es wurde daraufhin eine Blutentnahme angeordnet und durchgeführt. Weiter wurde der Führerschein beschlagnahmt sowie die Weiterfahrt unterbunden. Zur Verhinderung weiterer Straftaten kam die 34-Jährige in Sicherheitsgewahrsam. Sieben Personen aus der Gruppe wurden leicht verletzt. Sie erlitten Reizungen der Augen und der Atemwege, benötigten jedoch keine medizinische Behandlung. Die Polizei Memmingen ermittelt nun wegen gefährlicher Körperverletzung, Trunkenheit im Verkehr sowie Beleidigung. (PI Memmingen)"
+    ],
+    "case_key": "69ba29e1a6e65c54",
+    "case_ordinal": 9,
+    "categories": [
+      "Gewaltdelikt",
+      "Drogendelikt"
+    ],
+    "content_hash": "69ba29e1a6e65c544665ec2e25932d7c0da84297b1fa853585a0fa6b8cf7f435",
+    "guid": "urn:polizei-bayern:113335:69ba29e1a6e65c54",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113335/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1798192920,
+    "source_id": "113335",
+    "source_title": "PP SWS | Pressemeldungen vom 25.12.2026",
+    "title": "Betrunkene Autofahrerin greift Gruppe mit Reizgas an"
+  },
+  {
+    "body": [
       "NÜRNBERG/MITTELFRANKEN. (1057) Mit dem heutigen Donnerstag (24.12.2026) schließt der diesjährige Nürnberger Christkindlesmarkt seine Pforten. Aus polizeilicher Sicht fällt die Bilanz äußerst positiv aus. Der Markt verlief insgesamt ruhig und friedlich. Nennenswerte Sicherheitsstörungen waren nicht zu verzeichnen.",
       "Die Kriminalität bewegte sich, wie bereits im letzten Jahr, über die gesamte Dauer des Marktes auf einem sehr niedrigen Niveau.",
       "So wurden nichtmal eine Handvoll Taschendiebstähle registriert. Gewaltdelikte, wie beispielsweise Körperverletzungen, waren nicht zu verzeichnen.",
@@ -10843,26 +10863,5 @@
     "source_id": "110693",
     "source_title": "Niederbayern: Ermittlungen nach tödlicher Schussabgabe – erneuter Zeugenaufruf der Kripo Landshut",
     "title": "Niederbayern: Ermittlungen nach tödlicher Schussabgabe – erneuter Zeugenaufruf der Kripo Landshut"
-  },
-  {
-    "body": [
-      "Nach Bedrohungshandlung - Polizei ermittelt gegen 20-Jährigen",
-      "WÜRZBURG / UNTERDÜRRBACH. Am Donnerstagabend kam es in der Rochusgasse zu einer Bedrohung zum Nachteil einer 35-Jährigen. Vor Ort konnte der Tatverdächtige schnell festgenommen werden. Bei dem Mann wurde unter anderem eine Schreckschusspistole sichergestellt. Die Polizei hat nun Ermittlungen eingeleitet.",
-      "In der Rochusgasse kam es am Donnerstag, gegen 19:30 Uhr, zu einer Schussabgabe aus einer Schreckschusswaffe in die Luft. Vor Ort konnte die Streife der Polizei Würzburg-Stadt den Tatverdächtigen schnell festnehmen. Es handelte es sich um einen 20-jährigen Deutschen. Während der Sachverhaltsaufnahme äußerte die Mitteilerin, eine 35-jährige Deutsche, dass die Waffe auch gezielt in ihre Richtung benutzt wurde. Die Schreckschusswaffe, sowie zwei weitere Druckluftgewehre, eine Luftpistole und zugehörige Munition wurden sichergestellt.",
-      "Der Mann muss sich nun wegen des Tatverdachts der Bedrohung, sowie Verstößen gegen das Waffengesetz verantworten."
-    ],
-    "case_key": "dc67d895055412a8",
-    "case_ordinal": 6,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "2d88cc0348a8d451c589968bc4490f30f9cbfba20ce5704d9e6f3422adfd8128",
-    "guid": "urn:polizei-bayern:110698:dc67d895055412a8",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110698/index.html",
-    "organization": "Polizeipräsidium Unterfranken",
-    "published_ts": 1793357160,
-    "source_id": "110698",
-    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 30.10.2026",
-    "title": "Nach Bedrohungshandlung - Polizei ermittelt gegen 20-Jährigen"
   }
 ]
