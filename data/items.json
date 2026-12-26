@@ -1,6 +1,25 @@
 [
   {
     "body": [
+      "Mit gestohlenen E-Scooter und unter Drogeneinfluss unterwegs",
+      "KAUFBEUREN. Am Samstag, den 25.12.2026, gegen 17:00 Uhr, wurde ein 18-Jähriger im Stadtgebiet Kaufbeuren mit seinem E-Scooter einer Verkehrskontrolle unterzogen. Dabei stellten die Beamten fest, dass der E-Scooter entwendet worden war. Zudem wies der junge Mann drogentypische Ausfallerscheinungen auf. Ein durchgeführter Drogentest reagierte positiv auf Marihuana. Die Weiterfahrt wurde umgehend unterbunden. Der E-Scooter wurde sichergestellt. Gegen den 18-Jährigen wird nun wegen Diebstahls, sowie Führen eines Kraftfahrzeugs unter Drogeneinfluss ermittelt. (PI Kaufbeuren)"
+    ],
+    "case_key": "6320835432834ccb",
+    "case_ordinal": 5,
+    "categories": [
+      "Drogendelikt"
+    ],
+    "content_hash": "6320835432834ccb75792248ef60c1fc797247997e49cc8e15aa567e1525ed08",
+    "guid": "urn:polizei-bayern:113359:6320835432834ccb",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113359/index.html",
+    "organization": "Polizeipräsidium Schwaben Süd/West",
+    "published_ts": 1798300380,
+    "source_id": "113359",
+    "source_title": "PP SWS | Pressemeldungen vom 26.12.2026",
+    "title": "Mit gestohlenen E-Scooter und unter Drogeneinfluss unterwegs"
+  },
+  {
+    "body": [
       "Betrunkene Autofahrerin greift Gruppe mit Reizgas an",
       "MEMMINGEN. In der Nacht zum Freitag, 25.12.26, kam es gegen 00:50 Uhr auf dem Gelände einer Tankstelle in der Europastraße zu einem Angriff mit Tierabwehrspray. Eine 34-jährige Deutsche parkte ihren Pkw auf dem Tankstellengelände, auf dem sich zu diesem Zeitpunkt eine neunköpfige Gruppe mit deutscher, kosovarischer, irakischer und deutsch-russischer Staatsangehörigkeit aufhielt. Die Frau soll Mitglieder der Gruppe unvermittelt beleidigt und anschließend mit einem Tierabwehrspray angegriffen haben. Daraufhin stieg sie wieder in ihr Fahrzeug und versuchte, in Richtung Autobahn zu flüchten. Nach wenigen Hundert Metern stoppten mehrere Streifebesatzungen der Polizeiinspektion Memmingen den Pkw. Im Zuge der Sachverhaltsaufnahme ergab ein Atemalkoholtest bei der Fahrerin einen Wert von knapp über zwei Promille. Zudem räumte sie den Konsum von Betäubungsmitteln ein. Es wurde daraufhin eine Blutentnahme angeordnet und durchgeführt. Weiter wurde der Führerschein beschlagnahmt sowie die Weiterfahrt unterbunden. Zur Verhinderung weiterer Straftaten kam die 34-Jährige in Sicherheitsgewahrsam. Sieben Personen aus der Gruppe wurden leicht verletzt. Sie erlitten Reizungen der Augen und der Atemwege, benötigten jedoch keine medizinische Behandlung. Die Polizei Memmingen ermittelt nun wegen gefährlicher Körperverletzung, Trunkenheit im Verkehr sowie Beleidigung. (PI Memmingen)"
     ],
@@ -10840,28 +10859,5 @@
     "source_id": "110700",
     "source_title": "Versuchte Vergewaltigung einer Joggerin in Heilsbronn – Tatverdächtiger festgenommen",
     "title": "Versuchte Vergewaltigung einer Joggerin in Heilsbronn – Tatverdächtiger festgenommen"
-  },
-  {
-    "body": [
-      "DINGOLFING. Im Zusammenhang mit einer tödlichen Schussabgabe auf einen 43-Jährigen am Montag, 26.10.2026, gehen die Ermittlungen der zwischenzeitlich rund 50-köpfigen Sonderkommission der Kriminalpolizeiinspektion Landshut weiter.",
-      "Im Zuge der intensiven und umfangreichen Ermittlungen werden die Beamtinnen und Beamten nun auch von der Operativen Fallanalyse (OFA) des Polizeipräsidiums München sowie dem Bayerischen Landeskriminalamtes (BLKA) unterstützt.",
-      "Die Kriminalpolizeiinspektion Landshut bittet im Zusammenhang mit den Ermittlungen erneut um Zeugenhinweise.",
-      "Personen, die am Montag, 26.10.2026, in der Zeit zwischen ca. 10.30 Uhr und 12.45 Uhr verdächtige Beobachtungen im Bereich der Schwedenschanze/Eppenauerstraße und der Oberdingolfinger Straße gemacht haben, oder sonstige Angaben zum Tatgeschehen machen können, werden gebeten, sich unter der bei der Kriminalpolizeiinspektion Landshut eigens zur Hinweisaufnahme eingericheten Rufnummer, Tel. 0871/9252-2222, oder jeder andere Polizeidienststelle in Verbindung zu setzen.",
-      "Das Hinweistelefon ist 24 Stunden besetzt.",
-      "Veröffentlicht: 30.10.2026, 11.05 Uhr"
-    ],
-    "case_key": "99ddfa979972aaad",
-    "case_ordinal": 0,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "08bf8c1459bdfc7725f8a8a46b4313e876fed8658a15cf444bc512ea931aeb38",
-    "guid": "urn:polizei-bayern:110693:99ddfa979972aaad",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110693/index.html",
-    "organization": "Polizeipräsidium Niederbayern",
-    "published_ts": 1793357160,
-    "source_id": "110693",
-    "source_title": "Niederbayern: Ermittlungen nach tödlicher Schussabgabe – erneuter Zeugenaufruf der Kripo Landshut",
-    "title": "Niederbayern: Ermittlungen nach tödlicher Schussabgabe – erneuter Zeugenaufruf der Kripo Landshut"
   }
 ]

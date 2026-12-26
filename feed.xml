@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 15:42:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:51:05 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 25 Dec 2026 10:02:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 15:53:00 +0000</pubDate>
+    <item>
+      <title>Mit gestohlenen E-Scooter und unter Drogeneinfluss unterwegs</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113359/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:113359:6320835432834ccb</guid>
+      <pubDate>Sat, 26 Dec 2026 15:53:00 +0000</pubDate>
+      <category>Drogendelikt</category>
+      <description>&lt;p&gt;PM 26.12.2026, PP Schwaben Süd/West / Tatdatum 25.12.26 / Tatort: Kaufbeuren / Delikt: Fahren unter Betäubungsmitteleinfluss / Opfer: keine individualisierten Geschädigten / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: Der E-Scooter wurde sichergestellt. / Besonderheiten: Am Samstag, den 25.12.2026, gegen 17:00 Uhr, wurde ein 18-Jähriger im Stadtgebiet Kaufbeuren mit seinem E-Scooter einer Verkehrskontrolle unterzogen. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113359/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113359/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Betrunkene Autofahrerin greift Gruppe mit Reizgas an</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113335/index.html</link>
@@ -4015,14 +4023,6 @@
       <pubDate>Fri, 30 Oct 2026 11:09:00 +0000</pubDate>
       <category>Sexualdelikt</category>
       <description>&lt;p&gt;PM 30.10.2026, PP Mittelfranken / Tatdatum 28.10.26 / Tatort: Heilsbronn / Delikt: Sexualdelikt / Opfer: unbekannter Mann von hinten angriff und überwältigte. / Tatverdächtige: 1 (21 Jahre, polnisch) / Ergebnis: festgenommen / Besonderheiten: (921) Wie mit Meldung 919 berichtet, griff am Mittwochabend (28.10.2026) ein bislang unbekannter Mann eine Joggerin in Heilsbronn (Lkrs. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Niederbayern: Ermittlungen nach tödlicher Schussabgabe – erneuter Zeugenaufruf der Kripo Landshut</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110693/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110693:99ddfa979972aaad</guid>
-      <pubDate>Fri, 30 Oct 2026 10:46:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 30.10.2026, PP Niederbayern / Tatdatum 26.10.26 / Tatort: Dingolfing / Delikt: Gewaltdelikt / Opfer: nicht näher mitgeteilt / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: nicht mitgeteilt / Besonderheiten: Im Zusammenhang mit einer tödlichen Schussabgabe auf einen 43-Jährigen am Montag, 26.10.2026, gehen die Ermittlungen der zwischenzeitlich rund 50-köpfigen Sonderkommission der Kriminalpolizeiinspektion Landshut weiter. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110693/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110693/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
