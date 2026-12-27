@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 18:51:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:47:22 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 26 Dec 2026 15:53:00 +0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 07:29:00 +0000</pubDate>
+    <item>
+      <title>KARLSTADT, LKR.</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113369/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:113369:13480d5529adf6d1</guid>
+      <pubDate>Sun, 27 Dec 2026 07:29:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 27.12.2026, PP Unterfranken / Tatdatum 25.12.26 / Tatort: Karlstadt, Lkr. Main-Spessart, Tiefen Weg / Delikt: Gewaltdelikt / Opfer: Am Freitag, gegen 10:00 Uhr, wurde im Bereich &amp;quot;Am Tiefen Weg / Am Saupurzel&amp;quot; ein Reh durch einen freilaufenden Hund mit weißem Fell angegriffen. / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: tatverdächtige Person flüchtig / Besonderheiten: Polizeiinspektion Karlstadt / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113369/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113369/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mit gestohlenen E-Scooter und unter Drogeneinfluss unterwegs</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113359/index.html</link>
@@ -4015,14 +4023,6 @@
       <pubDate>Fri, 30 Oct 2026 11:42:00 +0000</pubDate>
       <category>Organisierte Kriminalität</category>
       <description>&lt;p&gt;PM 30.10.2026, PP München / Tatdatum 29.10.26 / Tatort: Tisinstraße / Delikt: Organisierte Kriminalität / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (80 Jahre, deutsch) / Ergebnis: festgenommen / Besonderheiten: Der Vermögensschaden bewegt in einem niedrigen fünfstelligen Bereich. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110701/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110701/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Versuchte Vergewaltigung einer Joggerin in Heilsbronn – Tatverdächtiger festgenommen</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110700:58b39a519fd6e4f3</guid>
-      <pubDate>Fri, 30 Oct 2026 11:09:00 +0000</pubDate>
-      <category>Sexualdelikt</category>
-      <description>&lt;p&gt;PM 30.10.2026, PP Mittelfranken / Tatdatum 28.10.26 / Tatort: Heilsbronn / Delikt: Sexualdelikt / Opfer: unbekannter Mann von hinten angriff und überwältigte. / Tatverdächtige: 1 (21 Jahre, polnisch) / Ergebnis: festgenommen / Besonderheiten: (921) Wie mit Meldung 919 berichtet, griff am Mittwochabend (28.10.2026) ein bislang unbekannter Mann eine Joggerin in Heilsbronn (Lkrs. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

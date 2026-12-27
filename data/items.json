@@ -1,6 +1,25 @@
 [
   {
     "body": [
+      "Polizeiinspektion Karlstadt",
+      "KARLSTADT, LKR. MAIN-SPESSART. Am Freitag, gegen 10:00 Uhr, wurde im Bereich \"Am Tiefen Weg / Am Saupurzel\" ein Reh durch einen freilaufenden Hund mit weißem Fell angegriffen. Das verletzte Tier flüchtete zunächst in unbekannte Richtung und musste am Folgetag durch einen Jagdpächter erlöst werden. Die Polizei bittet um Beachtung der Stadtverordnung und der darin enthaltenen Leinenpflicht."
+    ],
+    "case_key": "13480d5529adf6d1",
+    "case_ordinal": 23,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "13480d5529adf6d1d2f6a792ee84894797818e4096555ec91511c117c7bdc0da",
+    "guid": "urn:polizei-bayern:113369:13480d5529adf6d1",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113369/index.html",
+    "organization": "Polizeipräsidium Unterfranken",
+    "published_ts": 1798356540,
+    "source_id": "113369",
+    "source_title": "Pressemeldungen des Polizeipräsidiums Unterfranken vom 27.12.2026",
+    "title": "KARLSTADT, LKR."
+  },
+  {
+    "body": [
       "Mit gestohlenen E-Scooter und unter Drogeneinfluss unterwegs",
       "KAUFBEUREN. Am Samstag, den 25.12.2026, gegen 17:00 Uhr, wurde ein 18-Jähriger im Stadtgebiet Kaufbeuren mit seinem E-Scooter einer Verkehrskontrolle unterzogen. Dabei stellten die Beamten fest, dass der E-Scooter entwendet worden war. Zudem wies der junge Mann drogentypische Ausfallerscheinungen auf. Ein durchgeführter Drogentest reagierte positiv auf Marihuana. Die Weiterfahrt wurde umgehend unterbunden. Der E-Scooter wurde sichergestellt. Gegen den 18-Jährigen wird nun wegen Diebstahls, sowie Führen eines Kraftfahrzeugs unter Drogeneinfluss ermittelt. (PI Kaufbeuren)"
     ],
@@ -10835,29 +10854,5 @@
     "source_id": "110701",
     "source_title": "Medieninformation der Polizei München vom 30.10.2026",
     "title": "1715. Organisierter Callcenterbetrug; sog. Schockanruf durch falsche Polizeibeamte – Oberhaching"
-  },
-  {
-    "body": [
-      "HEILSBRONN. (921) Wie mit Meldung 919 berichtet, griff am Mittwochabend (28.10.2026) ein bislang unbekannter Mann eine Joggerin in Heilsbronn (Lkrs. Ansbach) in sexuell motivierter Art und Weise an und flüchtete. Der Kriminalpolizei Ansbach gelang es durch zeitnah eingeleitete und intensiv geführte Ermittlungen, bereits am Tag nach der Tat einen dringend Tatverdächtigen zu ermitteln und festzunehmen.",
-      "Die Geschädigte befand sich gegen 17:30 Uhr beim Joggen, als sie ein ihr unbekannter Mann von hinten angriff und überwältigte. Der Unbekannte würgte die Frau massiv und versuchte sie zu entkleiden, was ihm nicht gelang. Im Anschluss flüchtete er in unbekannte Richtung.",
-      "Eine unmittelbar eingeleitete Fahndung, in die auch ein Personensuchhund eingebunden war, verlief zunächst ergebnislos.",
-      "Beamte des Fachkommissariats der Ansbacher Kriminalpolizei übernahmen daraufhin in Zusammenarbeit mit der Staatsanwaltschaft Ansbach sowie der örtlich zuständigen Polizeiinspektion Heilsbronn die weiteren Ermittlungen. Durch die intensiv und zielgerichtet geführten Ermittlungsmaßnahmen gelang es bereits am Folgetag einen dringend Tatverdächtigen zu identifizieren. Beamte nahmen den Mann am Donnerstagnachmittag (29.10.2026) in Heilsbronn fest.",
-      "Es handelt sich um einen 21-jährigen polnischen Staatsangehörigen mit Wohnsitz in Heilsbronn.",
-      "Die Staatsanwaltschaft Ansbach stellte Haftantrag wegen versuchter Vergewaltigung. Der 21-Jährige wird zeitnah dem Ermittlungsrichter zur Prüfung der Haftfrage vorgeführt.",
-      "Erstellt durch: Janine Mendel"
-    ],
-    "case_key": "58b39a519fd6e4f3",
-    "case_ordinal": 0,
-    "categories": [
-      "Sexualdelikt"
-    ],
-    "content_hash": "8439bd75668f581b6f7198233b51e1cfd4bdec7f693cde14d6087b8dfec5280d",
-    "guid": "urn:polizei-bayern:110700:58b39a519fd6e4f3",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110700/index.html",
-    "organization": "Polizeipräsidium Mittelfranken",
-    "published_ts": 1793358540,
-    "source_id": "110700",
-    "source_title": "Versuchte Vergewaltigung einer Joggerin in Heilsbronn – Tatverdächtiger festgenommen",
-    "title": "Versuchte Vergewaltigung einer Joggerin in Heilsbronn – Tatverdächtiger festgenommen"
   }
 ]
