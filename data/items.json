@@ -1,6 +1,32 @@
 [
   {
     "body": [
+      "EGGENFELDEN. LKR. ROTTAL-INN. Am Samstag, 19.12.2026, ereignete sich am Parkplatz eines Schnellrestaurants am Schellenbruckplatz eine körperliche Auseinandersetzung.",
+      "Nach derzeitigem Stand der Ermittlungen kam es am 19.12.2026, gegen 03:30 Uhr, am Schellenbruckplatz in Eggenfelden zunächst zu einer verbalen Streitigkeit zwischen zwei männlichen Personengruppen. Im weiteren Verlauf sollen fünf bislang unbekannte Männer einen 33-jährigen Mann zu Boden gebracht und auf ihn eingeschlagen haben. Erst als dessen Freunde eingriffen, ließen die Männer von ihm ab und flüchteten mit einem Pkw in unbekannte Richtung.",
+      "Der 33-jährige Deutsche erlitt dabei schwere Kopfverletzungen und musste daraufhin stationär behandelt werden. Einem 18-jährigen Deutschen wurde im Rahmen der Auseinandersetzung ins Gesicht geschlagen.",
+      "Die Kriminalpolizei ermittelt derzeit wegen des Verdachts einer gefährlichen Körperverletzung.",
+      "Zeugenaufruf",
+      "Laut Angaben des 33-Jährigen soll es sich bei der Tätergruppierung um fünf männliche Personen mit südländischer Erscheinung, im Alter zwischen 20 und 30 Jahren, handeln.",
+      "Die Kriminalpolizeiinspektion Passau bittet Personen, die sachdienliche Hinweise zu den gesuchten Personen, zur Auseinandersetzung am Schellenbruckplatz oder zu verdächtigen Fahrzeugen machen können, sich unter der 0851/9511-0 zu melden.",
+      "Medienkontakt: Polizeipräsidium Niederbayern, PKin Lippert, Tel.: 09421/868-1050",
+      "Veröffentlicht: 29.12.2026, 09:00 Uhr"
+    ],
+    "case_key": "1d1ebd5fe91c23a7",
+    "case_ordinal": 0,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "ca7f41e5f21fcc28faa112dc1abbe38242175368d951441c6f9ea775b71818ef",
+    "guid": "urn:polizei-bayern:113450:1d1ebd5fe91c23a7",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113450/index.html",
+    "organization": "Polizeipräsidium Niederbayern",
+    "published_ts": 1798530720,
+    "source_id": "113450",
+    "source_title": "Niederbayern: Streit eskaliert – Zeugenaufruf der Kriminalpolizei",
+    "title": "Niederbayern: Streit eskaliert – Zeugenaufruf der Kriminalpolizei"
+  },
+  {
+    "body": [
       "Innenstadt– Am Freitag (25.12.2026) kam es zu einem Raub an einem 67-Jährigen in der Laugingerstraße.",
       "Gegen 22.45 Uhr sprach ein bislang unbekannter Täter den 67-Jährigen an, um diesem etwas zu verkaufen. Der 67-Jährige lehnte ab. Daraufhin schlug der Täter den 67-Jährigen und entwendete dessen Geldbörse. Anschließend flüchtete der Täter über die Branderstraße.",
       "Es entstand ein Beuteschaden im oberen zweistelligen Bereich.",
@@ -10870,24 +10896,5 @@
     "source_id": "110749",
     "source_title": "PP SWS | Pressemeldungen vom 01.11.2026",
     "title": "Brandstiftung an Kleidercontainer"
-  },
-  {
-    "body": [
-      "Körperverletzung und Widerstand",
-      "BAD WÖRISHOFEN. Sonntagnacht kam es in einer Bar in der Innenstadt von Bad Wörishofen zu einer körperlichen Auseinandersetzung mit mehreren Beteiligten. Einer der Beteiligten musste aufgrund seiner Verletzungen sich im Krankenhaus behandelt werden. Während der Anzeigenaufnahme kam durch einen 30-jährigen Ukrainer zu einem Widerstand gegen die eingesetzten Beamten. Der 30-Jährige biss einem Beamten in den Oberschenkel und trat einen weiteren mit dem Fuß. Einer der Polizisten wurde hierbei verletzt. Der 30-jährige Ukrainer wurde in Gewahrsam genommen. Es wurde ein Ermittlungsverfahren wegen Widerstands gegen Vollstreckungsbeamte, tätlicher Angriff auf Vollstreckungsbeamte sowie Körperverletzung eingeleitet. (PI Bad Wörishofen)"
-    ],
-    "case_key": "1fb7a8dbcb83d807",
-    "case_ordinal": 18,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "1fb7a8dbcb83d807d0b5545eb741fcc6aa382dfc00e75a472863011b7023858b",
-    "guid": "urn:polizei-bayern:110749:1fb7a8dbcb83d807",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1793525340,
-    "source_id": "110749",
-    "source_title": "PP SWS | Pressemeldungen vom 01.11.2026",
-    "title": "Körperverletzung und Widerstand"
   }
 ]

@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 17:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:23:10 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 28 Dec 2026 14:33:00 +0000</pubDate>
+    <pubDate>Tue, 29 Dec 2026 07:52:00 +0000</pubDate>
+    <item>
+      <title>Niederbayern: Streit eskaliert – Zeugenaufruf der Kriminalpolizei</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113450/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:113450:1d1ebd5fe91c23a7</guid>
+      <pubDate>Tue, 29 Dec 2026 07:52:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 29.12.2026, PP Niederbayern / Tatdatum 19.12.26 / Tatort: Eggenfelden. Lkr. Rottal-Inn, Parkplatz / Delikt: Körperverletzung / Opfer: 1 (18 Jahre, deutsch) / Tatverdächtige: 1 (33 Jahre, deutsch) / Ergebnis: nicht mitgeteilt / Besonderheiten: Am Samstag, 19.12.2026, ereignete sich am Parkplatz eines Schnellrestaurants am Schellenbruckplatz eine körperliche Auseinandersetzung. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113450/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113450/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Innenstadt– Am Freitag (25.12.2026) kam es zu einem Raub an einem 67-Jährigen in der Laugingerstraße.</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113435/index.html</link>
@@ -4015,14 +4023,6 @@
       <pubDate>Sun, 01 Nov 2026 09:29:00 +0000</pubDate>
       <category>Gewaltdelikt</category>
       <description>&lt;p&gt;PM 01.11.2026, PP Schwaben Süd/West / Tatdatum 31.–01.11.26 / Tatort: Heimenkirch, Freibadstraße / Delikt: Gewaltdelikt / Opfer: nicht näher mitgeteilt / Tatverdächtige: In der Nacht von Samstag auf Sonntag haben unbekannte Täter im Bereich der Freibadstraße einen Kleidercontainer entzündet. / Ergebnis: nicht mitgeteilt / Besonderheiten: Das Feuer am Kleidercontainer konnte durch die Feuerwehr gelöscht werden. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Körperverletzung und Widerstand</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110749:1fb7a8dbcb83d807</guid>
-      <pubDate>Sun, 01 Nov 2026 09:29:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 01.11.2026, PP Schwaben Süd/West / Tatdatum 01.11.26 / Tatort: nicht näher mitgeteilt / Delikt: tätlicher Angriff auf Vollstreckungsbeamte / Opfer: Einer der Polizisten wurde hierbei verletzt. / Tatverdächtige: 1 (30 Jahre, ukrainisch) / Ergebnis: Krankenhausbehandlung bzw. -unterbringung / Besonderheiten: Der 30-Jährige biss einem Beamten in den Oberschenkel und trat einen weiteren mit dem Fuß. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110749/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
