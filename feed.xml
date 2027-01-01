@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 17:21:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:52:49 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 01 Jan 2027 15:30:00 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 21:21:00 +0000</pubDate>
+    <item>
+      <title>9. Vollendetes Tötungsdelikt – Obermenzing</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113576/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:113576:9</guid>
+      <pubDate>Fri, 01 Jan 2027 21:21:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 01.01.2027, PP München / Tatdatum 01.01.27 / Tatort: Frauendorferstraße / Delikt: Gewaltdelikt / Opfer: nicht näher mitgeteilt / Tatverdächtige: 1 (26 Jahre); Staatsangehörigkeit nicht mitgeteilt / Ergebnis: festgenommen / Besonderheiten: Am Freitag, 01.01.2027, gegen 17:40 Uhr, wurde die Einsatzzentrale des Polizeipräsidiums München durch die Integrierte Rettungsleitstelle darüber in Kenntnis gesetzt, dass in einer Wohnung eines Einfamilienhauses in der Frauendorferstraße eine tote Person aufgefunden wurde. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113576/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113576/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>48-jähriger Mann nach Auseinandersetzung mit drei bis vier unbekannten Tätern hirntot – Zeugen gesucht</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113571/index.html</link>
@@ -4014,14 +4022,6 @@
       <pubDate>Wed, 04 Nov 2026 16:26:00 +0000</pubDate>
       <category>Drogendelikt</category>
       <description>&lt;p&gt;PM 04.11.2026, PP Oberbayern Nord / Tatdatum 02.11.26 / Tatort: INGOLSTADT.Umfangreiche Ermittlungen führten die Kriminalpolizei Ingolstadt auf die Spur mutmaßlicher Rauschgifthändler / Delikt: Drogendelikt / Opfer: keine individualisierten Geschädigten / Tatverdächtige: 1 (25 Jahre, albanisch); 1 (19 Jahre, albanisch) / Ergebnis: festgenommen; Untersuchungshaft; nach Abschluss der polizeilichen Maßnahmen entlassen / Besonderheiten: Bei einer anschließenden Durchsuchung seiner Unterkunft in Ingolstadt wurden weitere 15 Gramm Kokain sowie eine erlaubnispflichtige Schreckschusswaffe sichergestellt. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110967/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110967/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Raubüberfall im Stadtteil Bühl | Zeugen gesucht</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110966/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110966:fbad3bfd6a971615</guid>
-      <pubDate>Wed, 04 Nov 2026 15:19:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 04.11.2026, PP Schwaben Süd/West / Tatdatum 03.11.26 / Tatort: Kempten / Delikt: Raub / Opfer: 1 (Frau, 79 Jahre); Staatsangehörigkeit nicht mitgeteilt / Tatverdächtige: unbekannte Person (Der Mann wird als etwa 170 cm groß und von schlanker Statur beschrieben.; Staatsangehörigkeit nicht mitgeteilt) / Ergebnis: tatverdächtige Person flüchtig / Besonderheiten: Die Frau war auf dem Heimweg von der Bushaltestelle „Auf dem Bühl“ zu ihrer Wohnung. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110966/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110966/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
