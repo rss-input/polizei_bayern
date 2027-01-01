@@ -1,6 +1,28 @@
 [
   {
     "body": [
+      "NIEDERBAYERN. Die Polizeidienststellen im Regierungsbezirk ziehen Bilanz zum Einsatzgeschehen in der Silvesternacht.",
+      "Die niederbayerischen Polizeidienststellen bewerkstelligten im Zeitraum von 31.12.2026, 18:00 Uhr bis 01.01.2027, 07:00 Uhr ein Aufkommen von über 300 Einsätzen, wobei knapp 200 davon einen konkreten Silvester-Bezug aufwiesen. Insgesamt waren in diesem Kontext 39 Körperverletzungen mit größtenteils leicht verletzten Personen, 29 Sachbeschädigungen mit einem Gesamtschaden von knapp 180.000 Euro, sowie an die 31 Ruhestörungen zu verzeichnen.",
+      "Durch den unsachgemäßen Gebrauch von Feuerwerkskörpern, Raketen oder Böllern kam es im Laufe der Nacht auch zu vereinzelten Bränden. In Pfarrkirchen zum Beispiel geriet ein Fahrzeug nach dem Entsorgen von Feuerwerksbatterien in Vollbrand. Offenbar auch durch Feuerwerksraketen verursacht, brannten in Langquaid Teile eines Schuldaches.",
+      "Erfreulicherweise wurden keine Angriffe auf die polizeilichen Einsatzkräfte bekannt, alle konnten den Dienst unverletzt beenden.",
+      "Veröffentlicht: 01.01.2027, 08:15 Uhr"
+    ],
+    "case_key": "5e35f978ac4ebae8",
+    "case_ordinal": 0,
+    "categories": [
+      "Gewaltdelikt"
+    ],
+    "content_hash": "665de84b5c29e0d016051b39d4f6d0fcfb40e942814a35786015008dabd7e908",
+    "guid": "urn:polizei-bayern:113553:5e35f978ac4ebae8",
+    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113553/index.html",
+    "organization": "Polizeipräsidium Niederbayern",
+    "published_ts": 1798786980,
+    "source_id": "113553",
+    "source_title": "Niederbayern: Einsatzbilanz der Polizei zur Silvesternacht 2026/2027",
+    "title": "Niederbayern: Einsatzbilanz der Polizei zur Silvesternacht 2026/2027"
+  },
+  {
+    "body": [
       "Unbekannter blendet Passanten mit einem Laserpointer",
       "GÜNZBURG. Am 30.12.2026, zwischen 21.10 Uhr und 21.35 Uhr kam es in Günzburg zu zwei Vorfällen, bei welchen Personen mit einem grünen Laserpointer attackiert wurden. In der Rebaystraße blendete der unbekannte Täter in einem vor der Rebayhalle parkenden Pkw die beiden Insassen. Als der Pkw wegfuhr und wendete, wurde von hinten weiter in den Pkw geleuchtet. In der Straße Am Südlichen Burgfrieden wurden zwei Jugendliche vermutlich durch den gleichen Täter ebenfalls durch einen grünen Laserpointer angegangen. Der Täter war jeweils weiter von den angegangenen Personen entfernt und mit einem E-Scooter unterwegs. Zeugen werden gebeten, sich bei der PI Günzburg, Tel. 08221-9190 zu melden. (PI Günzburg)"
     ],
@@ -10853,24 +10875,5 @@
     "source_id": "110875",
     "source_title": "Medieninformation der Polizei München vom 03.11.2026",
     "title": "1734. Festnahme nach Widerstand – Altstadt"
-  },
-  {
-    "body": [
-      "Fahrraddiebstahl und Körperverletzung endet mit Widerstand",
-      "KEMPTEN. Am Montagabend kam es am Bahnhofplatz zu einer körperlichen Auseinandersetzung zwischen einem 67-jährigen Deutschen und einem 36-jährigen Kroaten. Der 36-Jährige schlug den 67-Jährigen mehrmals und entwendete dessen Fahrrad. Kurze Zeit später kehrte der Mann jedoch mit dem Fahrrad wieder zurück. Bei der anschließenden Sachverhaltsaufnahme leistete der 36-Jährige Widerstand gegen die eingesetzten Polizeibeamten und beleidigte diese. Zudem versuchte er, die Polizisten zu treten. Der 36-Jährige wurde daraufhin in polizeilichen Gewahrsam genommen. Die Polizei ermittelt nun wegen Körperverletzung, Diebstahl und Widerstands gegen Vollstreckungsbeamte gegen den 36-jährigen Kroaten. (PI Kempten)"
-    ],
-    "case_key": "963b6bd7b8597f04",
-    "case_ordinal": 3,
-    "categories": [
-      "Gewaltdelikt"
-    ],
-    "content_hash": "963b6bd7b8597f04f040d41e89412818a2c73861be7fc0939f8bf17bcc808c44",
-    "guid": "urn:polizei-bayern:110870:963b6bd7b8597f04",
-    "link": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110870/index.html",
-    "organization": "Polizeipräsidium Schwaben Süd/West",
-    "published_ts": 1793703600,
-    "source_id": "110870",
-    "source_title": "PP SWS | Pressemeldungen vom 03.11.2026",
-    "title": "Fahrraddiebstahl und Körperverletzung endet mit Widerstand"
   }
 ]

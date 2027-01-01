@@ -6,10 +6,18 @@
     <description>Gewalt-, Sexual- und Drogendelikte sowie organisierte Kriminalität aus den Pressemitteilungen der Bayerischen Polizei.</description>
     <language>de-DE</language>
     <generator>polizei-bayern-rss</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 12:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:54:46 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://rss-input.github.io/polizei_bayern/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 31 Dec 2026 09:11:00 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 07:03:00 +0000</pubDate>
+    <item>
+      <title>Niederbayern: Einsatzbilanz der Polizei zur Silvesternacht 2026/2027</title>
+      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113553/index.html</link>
+      <guid isPermaLink="false">urn:polizei-bayern:113553:5e35f978ac4ebae8</guid>
+      <pubDate>Fri, 01 Jan 2027 07:03:00 +0000</pubDate>
+      <category>Gewaltdelikt</category>
+      <description>&lt;p&gt;PM 01.01.2027, PP Niederbayern / Tatdatum 31.12.26 / Tatort: Niederbayern / Delikt: Körperverletzung / Opfer: nicht näher mitgeteilt / Tatverdächtige: nicht näher mitgeteilt / Ergebnis: nicht mitgeteilt / Besonderheiten: Die Polizeidienststellen im Regierungsbezirk ziehen Bilanz zum Einsatzgeschehen in der Silvesternacht. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113553/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113553/index.html&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unbekannter blendet Passanten mit einem Laserpointer</title>
       <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113536/index.html</link>
@@ -4015,14 +4023,6 @@
       <pubDate>Tue, 03 Nov 2026 11:35:00 +0000</pubDate>
       <category>Gewaltdelikt</category>
       <description>&lt;p&gt;PM 03.11.2026, PP München / Tatdatum 03.11.26 / Tatort: Herrnstraße / Delikt: tätlicher Angriff auf Vollstreckungsbeamte / Opfer: nicht näher mitgeteilt / Tatverdächtige: Bei ihm handelt es sich um einen 24-Jährigen mit ungarischer Staatsangehörigkeit und Wohnsitz im Landkreis Regensburg. Um etwaige Verletzungen des 24-Jährigen auszuschließen, wurde er einem Krankenhaus übergeben und dort entlassen. / Ergebnis: nach Abschluss der polizeilichen Maßnahmen entlassen; eine 24-jährige Person vorübergehend im Krankenhaus behandelt / Besonderheiten: Da der unbekannte Mann dies nicht unterließ, setzten die Polizeibeamten nach vorheriger Androhung Pfefferspray gegen ihn ein. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110875/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110875/index.html&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fahrraddiebstahl und Körperverletzung endet mit Widerstand</title>
-      <link>https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110870/index.html</link>
-      <guid isPermaLink="false">urn:polizei-bayern:110870:963b6bd7b8597f04</guid>
-      <pubDate>Tue, 03 Nov 2026 11:00:00 +0000</pubDate>
-      <category>Gewaltdelikt</category>
-      <description>&lt;p&gt;PM 03.11.2026, PP Schwaben Süd/West / Tatdatum 02.11.26 / Tatort: Kempten, Bahnhofplatz / Delikt: Körperverletzung / Opfer: 1 (36 Jahre, deutsch, kroatisch); 1 (67 Jahre, deutsch, kroatisch) / Tatverdächtige: 1 (36 Jahre, deutsch, kroatisch); 1 (36 Jahre, kroatisch) / Ergebnis: Die Polizei ermittelt nun wegen Körperverletzung, Diebstahl und Widerstands gegen Vollstreckungsbeamte gegen den 36-jährigen Kroaten. (PI Kempten) / Besonderheiten: Der 36-Jährige schlug den 67-Jährigen mehrmals und entwendete dessen Fahrrad. / &lt;a href="https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110870/index.html"&gt;https://www.polizei.bayern.de/aktuelles/pressemitteilungen/110870/index.html&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
